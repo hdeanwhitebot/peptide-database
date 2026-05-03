@@ -1,0 +1,308 @@
+[
+  {
+    "name": "Alpha Lipoic Acid (ALA)",
+    "full_name": "Alpha Lipoic Acid (ALA)",
+    "abbreviations": [
+      "ALA"
+    ],
+    "brand_names": [],
+    "category": "Vitamins & Supplements",
+    "half_life": "~30 min",
+    "half_life_hours": 0.5,
+    "storage": "Room temperature. Oral capsule or IV.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Universal antioxidant",
+      "Blood sugar support",
+      "Neuroprotection",
+      "Oral or IV injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 300,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "B-Complex Injectable",
+    "full_name": "B-Complex Injectable",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Vitamins & Supplements",
+    "half_life": "~Varies",
+    "half_life_hours": 8.0,
+    "storage": "Refrigerate. Multi-dose vial.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Multi-B vitamin injection",
+      "Energy and metabolism",
+      "Commonly added to IV drips",
+      "IM injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 1,
+    "default_dose_unit": "ml",
+    "default_route": "intramuscular",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Biotin Injectable",
+    "full_name": "Biotin Injectable",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Vitamins & Supplements",
+    "half_life": "~Several hrs",
+    "half_life_hours": 4.0,
+    "storage": "Refrigerate. Multi-dose vial.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "B7 vitamin injection",
+      "Hair, skin, nails",
+      "Higher bioavailability than oral",
+      "IM injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 5000,
+    "default_dose_unit": "mcg",
+    "default_route": "intramuscular",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "CoQ10 / Ubiquinol",
+    "full_name": "CoQ10 / Ubiquinol",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Vitamins & Supplements",
+    "half_life": "~33 hrs",
+    "half_life_hours": 33.0,
+    "storage": "Room temperature. Oral softgel.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Mitochondrial energy production",
+      "Heart health",
+      "Statin side effect mitigation",
+      "Ubiquinol more bioavailable"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 100,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Glutathione",
+    "full_name": "Glutathione",
+    "abbreviations": [
+      "GSH",
+      "glut"
+    ],
+    "brand_names": [],
+    "category": "Vitamins & Supplements",
+    "half_life": "~Several hrs",
+    "half_life_hours": 4.0,
+    "storage": "Lyophilized: refrigerate. Reconstituted: refrigerate 7 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Master antioxidant",
+      "Detoxification",
+      "Immune enhancement",
+      "Skin brightening"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 600,
+    "default_dose_unit": "mg",
+    "default_route": "intramuscular",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "L-Carnitine",
+    "full_name": "L-Carnitine",
+    "abbreviations": [
+      "LCAR"
+    ],
+    "brand_names": [],
+    "category": "Vitamins & Supplements",
+    "half_life": "~2-3 hrs",
+    "half_life_hours": 2.5,
+    "storage": "Room temperature. Pre-mixed vial.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Fat transport to mitochondria",
+      "Enhanced fat burning",
+      "Improved recovery",
+      "Cognitive support"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 2000,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "NMN",
+    "full_name": "NMN",
+    "abbreviations": [
+      "NMN"
+    ],
+    "brand_names": [],
+    "category": "Vitamins & Supplements",
+    "half_life": "~2-3 hrs",
+    "half_life_hours": 2.5,
+    "storage": "Room temperature. Keep dry.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "NAD+ precursor",
+      "Cellular energy and repair",
+      "Anti-aging supplement",
+      "Oral or sublingual"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 250,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "NR (Nicotinamide Riboside)",
+    "full_name": "NR (Nicotinamide Riboside)",
+    "abbreviations": [
+      "NR"
+    ],
+    "brand_names": [
+      "Tru Niagen"
+    ],
+    "category": "Vitamins & Supplements",
+    "half_life": "~2-3 hrs",
+    "half_life_hours": 2.5,
+    "storage": "Room temperature.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "NAD+ precursor",
+      "Mitochondrial health",
+      "Anti-aging supplement",
+      "Oral capsule"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 250,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Vitamin B12",
+    "full_name": "Vitamin B12",
+    "abbreviations": [
+      "B12",
+      "Methyl B12"
+    ],
+    "brand_names": [],
+    "category": "Vitamins & Supplements",
+    "half_life": "~6 days",
+    "half_life_hours": 144.0,
+    "storage": "Room temperature. Protect from light.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Energy and metabolism",
+      "Nerve function",
+      "Better absorption injected",
+      "IM and SubQ"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 1000,
+    "default_dose_unit": "mcg",
+    "default_route": "intramuscular",
+    "default_frequency": "monthly"
+  },
+  {
+    "name": "Vitamin D Injection",
+    "full_name": "Vitamin D Injection",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Vitamins & Supplements",
+    "half_life": "~2-3 weeks",
+    "half_life_hours": 432.0,
+    "storage": "Room temperature. Protect from light.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "High-dose vitamin D",
+      "For severe deficiency",
+      "IM injection",
+      "Less frequent than oral"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 50000,
+    "default_dose_unit": "iu",
+    "default_route": "intramuscular",
+    "default_frequency": "weekly"
+  }
+]

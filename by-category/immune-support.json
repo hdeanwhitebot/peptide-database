@@ -1,0 +1,478 @@
+[
+  {
+    "name": "Adalimumab",
+    "full_name": "Adalimumab",
+    "abbreviations": [],
+    "brand_names": [
+      "Humira"
+    ],
+    "category": "Immune Support",
+    "half_life": "~2 weeks",
+    "half_life_hours": 336.0,
+    "storage": "Refrigerate. Pre-filled pen/syringe.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "TNF-alpha blocker",
+      "Rheumatoid arthritis, Crohn's, psoriasis",
+      "Biweekly SubQ injection",
+      "Most prescribed biologic worldwide"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 40,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Dupilumab",
+    "full_name": "Dupilumab",
+    "abbreviations": [],
+    "brand_names": [
+      "Dupixent"
+    ],
+    "category": "Immune Support",
+    "half_life": "~Unknown",
+    "half_life_hours": 336.0,
+    "storage": "Refrigerate. Pre-filled syringe.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "IL-4/IL-13 blocker",
+      "Atopic dermatitis, asthma",
+      "Biweekly SubQ injection",
+      "Growing rapidly in prescriptions"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 300,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "cycle"
+  },
+  {
+    "name": "Erenumab",
+    "full_name": "Erenumab",
+    "abbreviations": [],
+    "brand_names": [
+      "Aimovig"
+    ],
+    "category": "Immune Support",
+    "half_life": "~28 days",
+    "half_life_hours": 672.0,
+    "storage": "Refrigerate. Room temp up to 7 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "CGRP receptor blocker",
+      "Migraine prevention",
+      "Monthly SubQ injection",
+      "Auto-injector pen"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 70,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "monthly"
+  },
+  {
+    "name": "Etanercept",
+    "full_name": "Etanercept",
+    "abbreviations": [],
+    "brand_names": [
+      "Enbrel"
+    ],
+    "category": "Immune Support",
+    "half_life": "~3-5 days",
+    "half_life_hours": 96.0,
+    "storage": "Refrigerate. Pre-filled syringe.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "TNF receptor blocker",
+      "RA, psoriatic arthritis, psoriasis",
+      "Weekly SubQ injection",
+      "Auto-injector pen"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 50.0,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Fremanezumab",
+    "full_name": "Fremanezumab",
+    "abbreviations": [],
+    "brand_names": [
+      "Ajovy"
+    ],
+    "category": "Immune Support",
+    "half_life": "~31 days",
+    "half_life_hours": 744.0,
+    "storage": "Refrigerate. Room temp up to 24 hrs before use.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Anti-CGRP antibody",
+      "Migraine prevention",
+      "Monthly or quarterly SubQ",
+      "Pre-filled syringe"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 225,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "monthly"
+  },
+  {
+    "name": "Glatiramer Acetate",
+    "full_name": "Glatiramer Acetate",
+    "abbreviations": [],
+    "brand_names": [
+      "Copaxone",
+      "Glatopa"
+    ],
+    "category": "Immune Support",
+    "half_life": "~Unknown",
+    "half_life_hours": 6.0,
+    "storage": "Refrigerate. Room temp 30 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Multiple sclerosis treatment",
+      "Immunomodulator",
+      "Daily or 3x/week SubQ",
+      "FDA approved"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 20,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Icatibant",
+    "full_name": "Icatibant",
+    "abbreviations": [],
+    "brand_names": [
+      "Firazyr"
+    ],
+    "category": "Immune Support",
+    "half_life": "~1-2 hrs",
+    "half_life_hours": 1.5,
+    "storage": "Room temperature. Pre-filled syringe.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Bradykinin B2 antagonist",
+      "Hereditary angioedema",
+      "Rapid symptom relief",
+      "SubQ injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 30,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "KPV",
+    "full_name": "KPV",
+    "abbreviations": [
+      "kpv",
+      "kpv peptide"
+    ],
+    "brand_names": [],
+    "category": "Immune Support",
+    "half_life": "~Short",
+    "half_life_hours": 1.0,
+    "storage": "Lyophilized: refrigerate. Reconstituted: refrigerate 28 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Potent NF-kB anti-inflammatory",
+      "Gut healing",
+      "Derived from alpha-MSH",
+      "Oral/SubQ/nasal"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 200,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Larazotide",
+    "full_name": "Larazotide",
+    "abbreviations": [
+      "AT-1001"
+    ],
+    "brand_names": [],
+    "category": "Immune Support",
+    "half_life": "~Short",
+    "half_life_hours": 2.0,
+    "storage": "Room temperature. Oral capsule.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Zonulin antagonist",
+      "Tightens gut junctions",
+      "Leaky gut/celiac",
+      "Oral administration"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 0.5,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "LL-37",
+    "full_name": "Cathelicidin Antimicrobial Peptide (Human)",
+    "abbreviations": [
+      "LL-37"
+    ],
+    "brand_names": [],
+    "category": "Immune Support",
+    "half_life": "~6 hours",
+    "half_life_hours": 6.0,
+    "storage": "Lyophilized: refrigerate, 1-2 years. Reconstituted: refrigerate, 30 days.",
+    "reconstitution": "5 mg vial + 2 mL BAC water = 2.5 mg/mL. 0.2 mL = 500 mcg.",
+    "injection_sites": [
+      "Abdomen",
+      "Thigh"
+    ],
+    "benefits": [
+      "Broad-spectrum antimicrobial (bacteria, viruses, fungi)",
+      "Disrupts biofilms (useful for chronic infections)",
+      "Modulates inflammation (balances immune response)",
+      "Enhances wound healing",
+      "Supports gut barrier function",
+      "Potential for Lyme, mold illness, chronic sinusitis"
+    ],
+    "stacking_info": "Best stacked with Thymosin Alpha-1 for antimicrobial + immune boost. Can pair with BPC-157 for gut healing. Sometimes used with NAD+ for immune/mitochondrial support.",
+    "contraindications": [
+      "Autoimmune diseases (may exacerbate)",
+      "Pregnancy/breastfeeding"
+    ],
+    "tags": [
+      "immune",
+      "antimicrobial",
+      "minimal_side_effects"
+    ],
+    "default_dose": 100,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Thymalin",
+    "full_name": "Thymalin",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Immune Support",
+    "half_life": "~Short",
+    "half_life_hours": 2.0,
+    "storage": "Lyophilized: refrigerate. Reconstituted: use within 7 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Thymus bioregulator",
+      "Restores immune/T-cell function",
+      "Anti-aging immune support",
+      "Lifespan extension studies"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 10,
+    "default_dose_unit": "mg",
+    "default_route": "intramuscular",
+    "default_frequency": "cycle"
+  },
+  {
+    "name": "Thymogen",
+    "full_name": "Thymogen",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Immune Support",
+    "half_life": "~Short",
+    "half_life_hours": 1.0,
+    "storage": "Room temperature. Sublingual.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Thymus-derived dipeptide",
+      "Immune modulation",
+      "T-cell support",
+      "Bioregulator protocol"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 100,
+    "default_dose_unit": "mcg",
+    "default_route": "intramuscular",
+    "default_frequency": "cycle"
+  },
+  {
+    "name": "Thymosin Alpha-1",
+    "full_name": "Thymosin Alpha-1 (Thymalfasin)",
+    "abbreviations": [
+      "Ta1"
+    ],
+    "brand_names": [
+      "Zadaxin"
+    ],
+    "category": "Immune Support",
+    "half_life": "~2-3 hours",
+    "half_life_hours": 2.5,
+    "storage": "Lyophilized: refrigerate, 2 years. Reconstituted: refrigerate, 30 days.",
+    "reconstitution": "3 mg vial + 1 mL BAC water = 3 mg/mL. 0.5 mL = 1.5 mg.",
+    "injection_sites": [
+      "Abdomen"
+    ],
+    "benefits": [
+      "Boosts T-cell function (activates CD4+, CD8+ T-cells)",
+      "Enhances immune response to infections",
+      "Used in hepatitis B/C, HIV, and cancer adjunct therapy",
+      "Anti-inflammatory (modulates cytokine production)",
+      "May improve vaccine efficacy",
+      "Supports immune recovery after illness"
+    ],
+    "stacking_info": "Can pair with LL-37 for antimicrobial + immune boost. Often used with Vitamin D and Zinc for immune support. Some clinicians pair with BPC-157 for gut-immune axis.",
+    "contraindications": [
+      "Organ transplant recipients (immunosuppression needed)",
+      "Autoimmune diseases (may exacerbate)",
+      "Pregnancy/breastfeeding"
+    ],
+    "tags": [
+      "immune",
+      "well_tolerated"
+    ],
+    "default_dose": 1.6,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "biweekly"
+  },
+  {
+    "name": "Vilon",
+    "full_name": "Vilon",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Immune Support",
+    "half_life": "~Short",
+    "half_life_hours": 1.0,
+    "storage": "Room temperature. Sublingual or capsule.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Immune bioregulator dipeptide",
+      "Thymus regeneration",
+      "Lys-Glu sequence",
+      "Anti-aging immune"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 333,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "cycle"
+  },
+  {
+    "name": "VIP",
+    "full_name": "VIP",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Immune Support",
+    "half_life": "~1-2 min",
+    "half_life_hours": 0.03,
+    "storage": "Lyophilized: refrigerate. Reconstituted: refrigerate 14 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Anti-inflammatory neuropeptide",
+      "Mast cell stabilizer",
+      "CIRS/mold treatment",
+      "Circadian rhythm"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 50,
+    "default_dose_unit": "mcg",
+    "default_route": "intranasal",
+    "default_frequency": "daily"
+  }
+]

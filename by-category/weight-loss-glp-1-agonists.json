@@ -1,0 +1,515 @@
+[
+  {
+    "name": "Cagrilintide",
+    "full_name": "Cagrilintide",
+    "abbreviations": [
+      "Cagri"
+    ],
+    "brand_names": [],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~7 days",
+    "half_life_hours": 168.0,
+    "storage": "Refrigerate. Research compound.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Long-acting amylin analog",
+      "22.7% weight loss (CagriSema)",
+      "Appetite reduction",
+      "Novel amylin pathway"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 2.4,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Dulaglutide",
+    "full_name": "Dulaglutide",
+    "abbreviations": [
+      "Dula"
+    ],
+    "brand_names": [
+      "Trulicity"
+    ],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~5 days",
+    "half_life_hours": 120.0,
+    "storage": "Refrigerate. Room temp up to 14 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Weekly GLP-1 agonist",
+      "Reduces A1C 1-1.5%",
+      "CV risk reduction",
+      "Pre-filled pen"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 1.5,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Exenatide",
+    "full_name": "Exenatide",
+    "abbreviations": [
+      "Exe"
+    ],
+    "brand_names": [
+      "Byetta",
+      "Bydureon"
+    ],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~2.4 hrs",
+    "half_life_hours": 2.4,
+    "storage": "Refrigerate. Pen: room temp 30 days after first use.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "First GLP-1 approved",
+      "Twice daily (Byetta)",
+      "Weekly ER (Bydureon)",
+      "Moderate weight loss"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 5.0,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Liraglutide",
+    "full_name": "Liraglutide",
+    "abbreviations": [
+      "Lira"
+    ],
+    "brand_names": [
+      "Victoza",
+      "Saxenda"
+    ],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~13 hrs",
+    "half_life_hours": 13.0,
+    "storage": "Refrigerate pens. In-use: room temp 30 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Daily GLP-1 agonist",
+      "5-8% weight loss",
+      "Glycemic control",
+      "FDA approved"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 1.8,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Lixisenatide",
+    "full_name": "Lixisenatide",
+    "abbreviations": [],
+    "brand_names": [
+      "Adlyxin"
+    ],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~3 hrs",
+    "half_life_hours": 3.0,
+    "storage": "Refrigerate. Room temp 14 days after first use.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Daily GLP-1 agonist",
+      "Type 2 diabetes",
+      "Moderate weight loss",
+      "Sanofi product"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 20,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Mazdutide",
+    "full_name": "Mazdutide",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~5 days",
+    "half_life_hours": 120.0,
+    "storage": "Refrigerate. Research compound.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Dual GLP-1/glucagon agonist",
+      "Approved in China 2025",
+      "Weight management",
+      "Innovent Biologics"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 6,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Naltrexone/Bupropion",
+    "full_name": "Naltrexone/Bupropion",
+    "abbreviations": [],
+    "brand_names": [
+      "Contrave"
+    ],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~5-14 hrs",
+    "half_life_hours": 10.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Combination appetite suppressant",
+      "Opioid antagonist + antidepressant",
+      "Reduces cravings",
+      "Oral tablet"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 16,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Phentermine",
+    "full_name": "Phentermine",
+    "abbreviations": [],
+    "brand_names": [
+      "Adipex-P",
+      "Lomaira"
+    ],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~19-24 hrs",
+    "half_life_hours": 21.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Sympathomimetic appetite suppressant",
+      "Most prescribed weight loss drug",
+      "Short-term use (12 weeks)",
+      "Schedule IV controlled"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 37.5,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Pramlintide",
+    "full_name": "Pramlintide",
+    "abbreviations": [],
+    "brand_names": [
+      "Symlin"
+    ],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~48 min",
+    "half_life_hours": 0.8,
+    "storage": "Refrigerate. Room temp 30 days after opening.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Amylin analog",
+      "Adjunct to insulin",
+      "Slows gastric emptying",
+      "Reduces postprandial glucose"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 60,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Retatrutide",
+    "full_name": "Retatrutide (Triple Agonist: GLP-1, GIP, Glucagon)",
+    "abbreviations": [
+      "Reta",
+      "ratatouille"
+    ],
+    "brand_names": [],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~6 days",
+    "half_life_hours": 144.0,
+    "storage": "Refrigerate (2-8Â°C). Protect from light.",
+    "reconstitution": "10 mg vial + 2 mL BAC water = 5 mg/mL",
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Triple receptor agonist (most potent weight loss peptide)",
+      "Average weight loss: 24% body weight in Phase 2 trials",
+      "Activates glucagon receptor to increase energy expenditure",
+      "Reduces visceral fat and improves metabolic markers",
+      "Once-weekly dosing"
+    ],
+    "stacking_info": "Standalone agent. Do NOT stack with other GLP-1 agonists. Can pair with CJC-1295/Ipamorelin for muscle preservation.",
+    "contraindications": [
+      "Personal or family history of medullary thyroid carcinoma",
+      "Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)",
+      "History of pancreatitis",
+      "Cardiovascular disease (due to glucagon activation)"
+    ],
+    "tags": [
+      "advanced",
+      "research_stage",
+      "weight_loss"
+    ],
+    "default_dose": 8,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Semaglutide",
+    "full_name": "Semaglutide",
+    "abbreviations": [
+      "Sema",
+      "glp"
+    ],
+    "brand_names": [
+      "Ozempic",
+      "Wegovy"
+    ],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~7 days",
+    "half_life_hours": 168.0,
+    "storage": "Refrigerate unopened (2-8Â°C / 36-46Â°F). In use: room temperature up to 28 days. Protect from light.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen (2 inches from belly button)",
+      "Thigh (front/outer)",
+      "Upper arm (back)"
+    ],
+    "benefits": [
+      "Mimics GLP-1 hormone to slow gastric emptying",
+      "Reduces appetite and food cravings",
+      "Improves insulin sensitivity",
+      "Average weight loss: 10-15% body weight over 6-12 months",
+      "Reduces cardiovascular risk in diabetes patients"
+    ],
+    "stacking_info": "Do NOT stack with other GLP-1 agonists (Tirzepatide, Retatrutide). Can stack with BPC-157 for gut healing and CJC-1295/Ipamorelin for muscle preservation during weight loss.",
+    "contraindications": [
+      "Personal or family history of medullary thyroid carcinoma",
+      "Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)",
+      "History of pancreatitis",
+      "Severe gastrointestinal disease"
+    ],
+    "tags": [
+      "beginner_friendly",
+      "fda_approved",
+      "weight_loss"
+    ],
+    "default_dose": 2.4,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Setmelanotide",
+    "full_name": "Setmelanotide",
+    "abbreviations": [],
+    "brand_names": [
+      "Imcivree"
+    ],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~11 hrs",
+    "half_life_hours": 11.0,
+    "storage": "Refrigerate. Room temp 30 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "MC4R agonist",
+      "Genetic obesity (POMC/LEPR)",
+      "FDA approved",
+      "Daily SubQ injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 2,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Survodutide",
+    "full_name": "Survodutide",
+    "abbreviations": [
+      "Survo"
+    ],
+    "brand_names": [],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~6 days",
+    "half_life_hours": 144.0,
+    "storage": "Refrigerate. Research compound.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Dual GLP-1/glucagon agonist",
+      "18.7% weight loss Phase 2",
+      "Metabolic dysfunction",
+      "Boehringer Ingelheim"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 4.8,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Tirzepatide",
+    "full_name": "Tirzepatide (Dual GIP/GLP-1 Receptor Agonist)",
+    "abbreviations": [
+      "Tirz",
+      "terz",
+      "terzz"
+    ],
+    "brand_names": [
+      "Mounjaro",
+      "Zepbound"
+    ],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~5 days",
+    "half_life_hours": 120.0,
+    "storage": "Refrigerate unopened (2-8Â°C). In use: room temperature up to 21 days. Protect from light.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Dual agonist: activates both GIP and GLP-1 receptors",
+      "Greater weight loss than semaglutide (avg 15-20%)",
+      "Improves insulin sensitivity and glycemic control",
+      "Reduces visceral fat",
+      "Better tolerated by some users (less nausea than semaglutide)"
+    ],
+    "stacking_info": "Do NOT stack with other GLP-1 agonists (redundant, increased side effects). Pairs well with CJC-1295/Ipamorelin for muscle retention and BPC-157 for gut health.",
+    "contraindications": [
+      "Personal or family history of medullary thyroid carcinoma",
+      "Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)",
+      "History of pancreatitis",
+      "Severe gastrointestinal disease"
+    ],
+    "tags": [
+      "beginner_friendly",
+      "fda_approved",
+      "weight_loss"
+    ],
+    "default_dose": 2.5,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Topiramate",
+    "full_name": "Topiramate",
+    "abbreviations": [],
+    "brand_names": [
+      "Topamax",
+      "Qsymia"
+    ],
+    "category": "Weight Loss / GLP-1 Agonists",
+    "half_life": "~21 hrs",
+    "half_life_hours": 21.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Anticonvulsant for weight loss",
+      "Combined with phentermine (Qsymia)",
+      "Appetite reduction",
+      "Oral tablet"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 96,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  }
+]

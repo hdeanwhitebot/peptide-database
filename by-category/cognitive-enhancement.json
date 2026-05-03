@@ -1,0 +1,398 @@
+[
+  {
+    "name": "Adamax",
+    "full_name": "Adamax",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Cognitive Enhancement",
+    "half_life": "~Several hrs",
+    "half_life_hours": 4.0,
+    "storage": "Nasal spray: refrigerate. Use within 30 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Most potent Semax derivative",
+      "Adamantane group added",
+      "Strongest BDNF stimulation",
+      "Nootropic research"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 0.5,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Cerebrolysin",
+    "full_name": "Cerebrolysin (Neuropeptide Mixture for Brain Repair)",
+    "abbreviations": [
+      "CBL"
+    ],
+    "brand_names": [
+      "Cerebrolysin"
+    ],
+    "category": "Cognitive Enhancement",
+    "half_life": "~6 hours",
+    "half_life_hours": 6.0,
+    "storage": "Store in original packaging. Refrigerate. Protect from light.",
+    "reconstitution": null,
+    "injection_sites": [],
+    "benefits": [
+      "Neuroprotective (stroke, brain injury, dementia)",
+      "Enhances neuroplasticity",
+      "Used in Europe/Asia for neurological conditions",
+      "Not FDA-approved in the US"
+    ],
+    "stacking_info": "Typically used as standalone IV therapy in clinical settings. Not commonly stacked with other peptides.",
+    "contraindications": [
+      "Epilepsy or seizure disorders",
+      "Severe renal impairment",
+      "Known hypersensitivity to porcine-derived products",
+      "Pregnancy/breastfeeding",
+      "Not FDA-approved in the US"
+    ],
+    "tags": [
+      "advanced",
+      "iv_only",
+      "clinical_setting",
+      "neuroprotective"
+    ],
+    "default_dose": 20,
+    "default_dose_unit": "ml",
+    "default_route": "intravenous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Dihexa",
+    "full_name": "N-Hexanoic-Tyr-Ile-(6) Aminohexanoic Amide",
+    "abbreviations": [
+      "Dihexa"
+    ],
+    "brand_names": [],
+    "category": "Cognitive Enhancement",
+    "half_life": "~2-4 hours",
+    "half_life_hours": 3.0,
+    "storage": "Room temperature, dry place.",
+    "reconstitution": null,
+    "injection_sites": [],
+    "benefits": [
+      "Extremely potent neuroplasticity enhancer (10,000x more potent than BDNF in vitro)",
+      "Promotes synaptogenesis (formation of new neural connections)",
+      "May improve memory and learning",
+      "Potential therapeutic for Alzheimer's (research stage)"
+    ],
+    "stacking_info": "Use alone due to extreme potency. Experienced users sometimes combine with Semax for cognitive stack, but this is not generally recommended.",
+    "contraindications": [
+      "Limited human safety data - use with extreme caution",
+      "Active cancer (HGF receptor stimulation)",
+      "Pregnancy/breastfeeding",
+      "History of seizures"
+    ],
+    "tags": [
+      "advanced",
+      "research_stage",
+      "cognitive",
+      "extreme_potency"
+    ],
+    "default_dose": 20,
+    "default_dose_unit": "mcg",
+    "default_route": "nasal",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "FGL (FG Loop)",
+    "full_name": "FGL (FG Loop)",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Cognitive Enhancement",
+    "half_life": "~Unknown",
+    "half_life_hours": 4.0,
+    "storage": "Lyophilized: refrigerate. Reconstituted: refrigerate 14 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "NCAM-derived peptide",
+      "Synaptic plasticity",
+      "Memory formation",
+      "Neural adhesion molecule"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 1.5,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "cycle"
+  },
+  {
+    "name": "N-Acetyl Selank Amidate",
+    "full_name": "N-Acetyl Selank Amidate",
+    "abbreviations": [
+      "NA-Selank"
+    ],
+    "brand_names": [],
+    "category": "Cognitive Enhancement",
+    "half_life": "~Several hrs",
+    "half_life_hours": 4.0,
+    "storage": "Nasal spray: refrigerate. Use within 30 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Stabilized anxiolytic",
+      "Anxiety reduction without sedation",
+      "Cognitive enhancement",
+      "Better bioavailability"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 300,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "N-Acetyl Semax Amidate",
+    "full_name": "N-Acetyl Semax Amidate",
+    "abbreviations": [
+      "NASA",
+      "NA-Semax",
+      "nac semax"
+    ],
+    "brand_names": [],
+    "category": "Cognitive Enhancement",
+    "half_life": "~Several hrs",
+    "half_life_hours": 4.0,
+    "storage": "Nasal spray: refrigerate. Use within 30 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Enhanced Semax BBB penetration",
+      "Potent BDNF stimulation",
+      "Focus and cognition",
+      "Neuroprotective"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 600,
+    "default_dose_unit": "mcg",
+    "default_route": "intranasal",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Noopept",
+    "full_name": "Noopept",
+    "abbreviations": [
+      "noopept"
+    ],
+    "brand_names": [],
+    "category": "Cognitive Enhancement",
+    "half_life": "~Short",
+    "half_life_hours": 1.0,
+    "storage": "Room temperature. Oral or sublingual.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "1000x potency of piracetam",
+      "Rapid cognitive enhancer",
+      "Neuroprotective",
+      "Oral and nasal"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 20,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Orexin-A",
+    "full_name": "Orexin-A",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Cognitive Enhancement",
+    "half_life": "~Short",
+    "half_life_hours": 0.5,
+    "storage": "Lyophilized: -20C. Reconstituted: refrigerate 7 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Wakefulness peptide",
+      "Combats narcolepsy",
+      "Cognitive alertness",
+      "33 amino acid neuropeptide"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 450,
+    "default_dose_unit": "nmol",
+    "default_route": "nasal",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "P21",
+    "full_name": "P21",
+    "abbreviations": [
+      "P021"
+    ],
+    "brand_names": [],
+    "category": "Cognitive Enhancement",
+    "half_life": "~Several hrs",
+    "half_life_hours": 6.0,
+    "storage": "Lyophilized: -20C. Reconstituted: refrigerate 14 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Cerebrolysin-derived",
+      "Stimulates neurogenesis",
+      "Memory and learning",
+      "BDNF expression"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 100,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "PE-22-28",
+    "full_name": "PE-22-28",
+    "abbreviations": [
+      "PE22",
+      "pe2228"
+    ],
+    "brand_names": [],
+    "category": "Cognitive Enhancement",
+    "half_life": "~Unknown",
+    "half_life_hours": 4.0,
+    "storage": "Lyophilized: refrigerate.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "TREK-1 channel activator",
+      "Antidepressant properties",
+      "Mood enhancement",
+      "Novel mechanism"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 300,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Selank",
+    "full_name": "Thr-Lys-Pro-Arg-Pro-Gly-Pro (Anxiolytic Nootropic Peptide)",
+    "abbreviations": [
+      "Selank"
+    ],
+    "brand_names": [],
+    "category": "Cognitive Enhancement",
+    "half_life": "~20-30 minutes",
+    "half_life_hours": 0.42,
+    "storage": "Nasal spray: refrigerate, use within 30 days. Lyophilized: refrigerate, 2 years.",
+    "reconstitution": null,
+    "injection_sites": [],
+    "benefits": [
+      "Reduces anxiety without sedation",
+      "Improves stress resilience",
+      "Enhances learning and memory",
+      "Modulates GABA and serotonin systems",
+      "Neuroprotective",
+      "Improves sleep quality"
+    ],
+    "stacking_info": "Best stacked with Semax for cognitive + anti-anxiety effects. Pairs with NAD+ for brain health. Can use with BPC-157 for gut-brain axis support.",
+    "contraindications": [
+      "Pregnancy/breastfeeding",
+      "Use with caution in combination with benzodiazepines"
+    ],
+    "tags": [
+      "nootropic",
+      "anxiolytic",
+      "nasal_spray",
+      "minimal_side_effects"
+    ],
+    "default_dose": 300,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Semax",
+    "full_name": "Methionyl-Glutamyl-Histidyl-Phenylalanyl-Prolyl-Glycyl-Proline",
+    "abbreviations": [
+      "Semax"
+    ],
+    "brand_names": [],
+    "category": "Cognitive Enhancement",
+    "half_life": "~20-30 minutes",
+    "half_life_hours": 0.42,
+    "storage": "Nasal spray: refrigerate after opening, use within 30 days. Lyophilized: refrigerate, 1-2 years.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen (subcutaneous, less common)"
+    ],
+    "benefits": [
+      "Enhances focus, concentration, and memory",
+      "Neuroprotective (protects against stroke, brain injury)",
+      "Increases BDNF (brain-derived neurotrophic factor)",
+      "Improves mood and reduces anxiety",
+      "Enhances cognitive performance under stress"
+    ],
+    "stacking_info": "Often stacked with Selank for cognitive + anti-anxiety effects. Pairs with NAD+ for brain health. Can use with Dihexa for neuroplasticity (advanced users only).",
+    "contraindications": [
+      "History of seizures",
+      "Pregnancy/breastfeeding"
+    ],
+    "tags": [
+      "nootropic",
+      "cognitive",
+      "nasal_spray"
+    ],
+    "default_dose": 600,
+    "default_dose_unit": "mcg",
+    "default_route": "nasal",
+    "default_frequency": "daily"
+  }
+]

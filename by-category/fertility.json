@@ -1,0 +1,287 @@
+[
+  {
+    "name": "Cetrorelix",
+    "full_name": "Cetrorelix",
+    "abbreviations": [],
+    "brand_names": [
+      "Cetrotide"
+    ],
+    "category": "Fertility",
+    "half_life": "~62 hrs",
+    "half_life_hours": 62.0,
+    "storage": "Refrigerate. Reconstitute before use.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "GnRH antagonist",
+      "Prevents premature ovulation",
+      "Used in IVF protocols",
+      "Daily SubQ injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 0.25,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Endometrin (Vaginal Progesterone)",
+    "full_name": "Endometrin (Vaginal Progesterone)",
+    "abbreviations": [],
+    "brand_names": [
+      "Endometrin",
+      "Crinone"
+    ],
+    "category": "Fertility",
+    "half_life": "~6-7 hrs",
+    "half_life_hours": 6.5,
+    "storage": "Room temperature. Vaginal insert.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Vaginal progesterone insert",
+      "IVF luteal support",
+      "2-3x daily",
+      "Alternative to PIO injections"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 100,
+    "default_dose_unit": "mg",
+    "default_route": "vaginal",
+    "default_frequency": "cycle"
+  },
+  {
+    "name": "FSH (Follitropin)",
+    "full_name": "FSH (Follitropin)",
+    "abbreviations": [
+      "Follitropin"
+    ],
+    "brand_names": [
+      "Gonal-F",
+      "Follistim",
+      "Puregon"
+    ],
+    "category": "Fertility",
+    "half_life": "~24-48 hrs",
+    "half_life_hours": 36.0,
+    "storage": "Refrigerate. Multi-dose pen or vial.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Follicle stimulating hormone",
+      "IVF ovarian stimulation",
+      "Grows multiple follicles",
+      "Daily SubQ injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 150,
+    "default_dose_unit": "iu",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Ganirelix",
+    "full_name": "Ganirelix",
+    "abbreviations": [],
+    "brand_names": [
+      "Ganirelix"
+    ],
+    "category": "Fertility",
+    "half_life": "~13 hrs",
+    "half_life_hours": 13.0,
+    "storage": "Room temperature. Pre-filled syringe.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "GnRH antagonist",
+      "Prevents premature LH surge",
+      "IVF protocol",
+      "Daily SubQ injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 250,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "hMG (Menotropins)",
+    "full_name": "hMG (Menotropins)",
+    "abbreviations": [],
+    "brand_names": [
+      "Menopur"
+    ],
+    "category": "Fertility",
+    "half_life": "~24-48 hrs",
+    "half_life_hours": 36.0,
+    "storage": "Lyophilized: room temp. Reconstituted: use immediately.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "FSH + LH combination",
+      "IVF stimulation protocol",
+      "Human menopausal gonadotropins",
+      "Daily SubQ or IM injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 150,
+    "default_dose_unit": "iu",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Letrozole",
+    "full_name": "Letrozole",
+    "abbreviations": [
+      "letro",
+      "fem"
+    ],
+    "brand_names": [
+      "Femara"
+    ],
+    "category": "Fertility",
+    "half_life": "~2 days",
+    "half_life_hours": 48.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Aromatase inhibitor for fertility",
+      "Ovulation induction",
+      "Off-label first-line for PCOS",
+      "Also used in breast cancer"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 2.5,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Lupron Trigger",
+    "full_name": "Lupron Trigger",
+    "abbreviations": [],
+    "brand_names": [
+      "Lupron"
+    ],
+    "category": "Fertility",
+    "half_life": "~3 hrs",
+    "half_life_hours": 3.0,
+    "storage": "Room temperature. SubQ injection.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "GnRH agonist trigger",
+      "Alternative to hCG trigger in IVF",
+      "Lower OHSS risk",
+      "Dual trigger protocols"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 40,
+    "default_dose_unit": "iu",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Ovidrel (Choriogonadotropin alfa)",
+    "full_name": "Ovidrel (Choriogonadotropin alfa)",
+    "abbreviations": [],
+    "brand_names": [
+      "Ovidrel"
+    ],
+    "category": "Fertility",
+    "half_life": "~29 hrs",
+    "half_life_hours": 29.0,
+    "storage": "Refrigerate. Pre-filled syringe.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Recombinant hCG trigger shot",
+      "Triggers final egg maturation",
+      "Given 36 hrs before egg retrieval",
+      "Single SubQ injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 250,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Progesterone in Oil (PIO)",
+    "full_name": "Progesterone in Oil (PIO)",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Fertility",
+    "half_life": "~25-50 hrs",
+    "half_life_hours": 35.0,
+    "storage": "Room temperature. IM injection. Warm before injecting.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Intramuscular progesterone",
+      "IVF luteal phase support",
+      "Daily IM injection in glute",
+      "Gold standard for IVF support"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 50,
+    "default_dose_unit": "mg",
+    "default_route": "intramuscular",
+    "default_frequency": "daily"
+  }
+]

@@ -1,0 +1,224 @@
+[
+  {
+    "name": "Dutasteride",
+    "full_name": "Dutasteride",
+    "abbreviations": [],
+    "brand_names": [
+      "Avodart"
+    ],
+    "category": "Men's Health",
+    "half_life": "~5 weeks",
+    "half_life_hours": 840.0,
+    "storage": "Room temperature. Oral capsule.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Dual 5-AR inhibitor (type 1 and 2)",
+      "More potent DHT blocker than finasteride",
+      "Hair loss and BPH",
+      "Long half-life"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 0.5,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Finasteride",
+    "full_name": "Finasteride",
+    "abbreviations": [
+      "fin"
+    ],
+    "brand_names": [
+      "Propecia",
+      "Proscar"
+    ],
+    "category": "Men's Health",
+    "half_life": "~6-8 hrs",
+    "half_life_hours": 7.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "5-alpha reductase inhibitor",
+      "Blocks DHT for hair loss",
+      "Also used for BPH",
+      "1mg daily for hair, 5mg for prostate"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 1.0,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Ketoconazole Shampoo",
+    "full_name": "Ketoconazole Shampoo",
+    "abbreviations": [],
+    "brand_names": [
+      "Nizoral"
+    ],
+    "category": "Men's Health",
+    "half_life": "~Topical",
+    "half_life_hours": 0.0,
+    "storage": "Room temperature. Topical shampoo.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Anti-fungal with anti-androgen properties",
+      "Reduces scalp DHT",
+      "2% shampoo",
+      "Used 2-3x weekly"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 2,
+    "default_dose_unit": "percent",
+    "default_route": "topical",
+    "default_frequency": "biweekly"
+  },
+  {
+    "name": "Minoxidil",
+    "full_name": "Minoxidil",
+    "abbreviations": [],
+    "brand_names": [
+      "Rogaine"
+    ],
+    "category": "Men's Health",
+    "half_life": "~4 hrs (oral)",
+    "half_life_hours": 4.0,
+    "storage": "Room temperature. Topical or oral.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Vasodilator for hair regrowth",
+      "Topical or oral (low dose)",
+      "FDA approved topical for hair loss",
+      "Oral 2.5-5mg off-label"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 2.5,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Sildenafil",
+    "full_name": "Sildenafil",
+    "abbreviations": [
+      "viagra"
+    ],
+    "brand_names": [
+      "Viagra"
+    ],
+    "category": "Men's Health",
+    "half_life": "~3-5 hrs",
+    "half_life_hours": 4.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "PDE5 inhibitor for ED",
+      "Increases blood flow",
+      "25-100mg as needed",
+      "Also used for pulmonary hypertension"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 50,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Tadalafil",
+    "full_name": "Tadalafil",
+    "abbreviations": [
+      "cialis"
+    ],
+    "brand_names": [
+      "Cialis"
+    ],
+    "category": "Men's Health",
+    "half_life": "~17.5 hrs",
+    "half_life_hours": 17.5,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Long-acting PDE5 inhibitor",
+      "Daily 5mg or as-needed 20mg",
+      "ED and BPH treatment",
+      "36-hour window of action"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 5,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Topical Spironolactone",
+    "full_name": "Topical Spironolactone",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Men's Health",
+    "half_life": "~Topical",
+    "half_life_hours": 0.0,
+    "storage": "Room temperature. Topical.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Topical anti-androgen for hair",
+      "Blocks DHT at scalp",
+      "No systemic side effects",
+      "Compounded cream"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 5,
+    "default_dose_unit": "ml",
+    "default_route": "topical",
+    "default_frequency": "daily"
+  }
+]

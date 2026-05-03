@@ -1,0 +1,616 @@
+[
+  {
+    "name": "Bronchogen",
+    "full_name": "Bronchogen",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~Short",
+    "half_life_hours": 1.0,
+    "storage": "Room temperature. Sublingual.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Lung/respiratory bioregulator",
+      "Bronchial epithelial support",
+      "Respiratory health",
+      "Khavinson protocol"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 1,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Cardiogen",
+    "full_name": "Cardiogen",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~Short",
+    "half_life_hours": 1.0,
+    "storage": "Room temperature. Sublingual.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Heart tissue bioregulator",
+      "Cardiomyocyte repair",
+      "Cardiac protection",
+      "Anti-aging cardiovascular"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 10,
+    "default_dose_unit": "mg",
+    "default_route": "sublingual",
+    "default_frequency": "cycle"
+  },
+  {
+    "name": "Dasatinib",
+    "full_name": "Dasatinib",
+    "abbreviations": [],
+    "brand_names": [
+      "Sprycel"
+    ],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~3-5 hrs",
+    "half_life_hours": 4.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Tyrosine kinase inhibitor",
+      "Senolytic paired with quercetin",
+      "Clears senescent cells",
+      "Intermittent dosing protocol"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 100,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "cycle"
+  },
+  {
+    "name": "Epitalon",
+    "full_name": "Epithalon (Ala-Glu-Asp-Gly) - Telomerase Activator",
+    "abbreviations": [
+      "Epithalon",
+      "epi"
+    ],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~6 hours",
+    "half_life_hours": 6.0,
+    "storage": "Lyophilized: refrigerate, 2 years. Reconstituted: refrigerate, 30 days.",
+    "reconstitution": "10 mg vial + 2 mL BAC water = 5 mg/mL. 0.2 mL = 1 mg.",
+    "injection_sites": [
+      "Abdomen"
+    ],
+    "benefits": [
+      "Activates telomerase, may lengthen telomeres (anti-aging)",
+      "Regulates melatonin production (improves sleep)",
+      "Antioxidant properties",
+      "May extend lifespan (animal studies show 10-20% increase)",
+      "Improves circadian rhythm"
+    ],
+    "stacking_info": "Often cycled with NAD+ for cellular repair. Pairs with GHK-Cu for skin/collagen. Can stack with CJC-1295 for growth hormone anti-aging effects.",
+    "contraindications": [
+      "Active cancer (theoretical concern with telomerase activation)",
+      "Pregnancy/breastfeeding"
+    ],
+    "tags": [
+      "advanced",
+      "anti_aging",
+      "longevity",
+      "cycled"
+    ],
+    "default_dose": 10,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "cycle"
+  },
+  {
+    "name": "Fisetin",
+    "full_name": "Fisetin",
+    "abbreviations": [
+      "fis"
+    ],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~Unknown",
+    "half_life_hours": 4.0,
+    "storage": "Room temperature. Oral capsule.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Natural senolytic flavonoid",
+      "Clears senescent cells",
+      "Found in strawberries",
+      "Intermittent high-dose protocol"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 500.0,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "cycle"
+  },
+  {
+    "name": "FOXO4-DRI",
+    "full_name": "FOXO4-DRI",
+    "abbreviations": [
+      "Proxofim"
+    ],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~Several hrs",
+    "half_life_hours": 6.0,
+    "storage": "Lyophilized: -20C. Reconstituted: refrigerate 7 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Senolytic kills senescent cells",
+      "Reverses cellular aging",
+      "Restores tissue function",
+      "Pioneering anti-aging"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 1.0,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "cycle"
+  },
+  {
+    "name": "GHK-Cu",
+    "full_name": "Glycyl-L-Histidyl-L-Lysine-Copper (Copper Peptide)",
+    "abbreviations": [
+      "GHK-Cu",
+      "ghk",
+      "ghkcu",
+      "copper peptide"
+    ],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~1 hour",
+    "half_life_hours": 1.0,
+    "storage": "Lyophilized: refrigerate, 1-2 years. Reconstituted: refrigerate, 30 days. Topical creams: room temperature, follow product label.",
+    "reconstitution": "50 mg vial + 5 mL BAC water = 10 mg/mL. 0.2 mL = 2 mg.",
+    "injection_sites": [
+      "Abdomen (subcutaneous for systemic effects)",
+      "Near skin areas for localized anti-aging"
+    ],
+    "benefits": [
+      "Stimulates collagen production (skin tightening, wrinkle reduction)",
+      "Promotes wound healing",
+      "Anti-inflammatory",
+      "Increases skin firmness, elasticity, and thickness",
+      "Reduces hyperpigmentation",
+      "Hair growth stimulation (topical scalp application)",
+      "Systemic: improves tissue remodeling, reduces oxidative stress"
+    ],
+    "stacking_info": "Pairs with BPC-157 for healing synergy. Often stacked with TB-500 for tissue repair. Can use with Epitalon for comprehensive anti-aging.",
+    "contraindications": [
+      "Wilson's disease (copper metabolism disorder)",
+      "Copper sensitivity/allergy",
+      "Pregnancy/breastfeeding"
+    ],
+    "tags": [
+      "beginner_friendly",
+      "topical_available",
+      "anti_aging",
+      "skin_health"
+    ],
+    "default_dose": 1.0,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Humanin",
+    "full_name": "Humanin",
+    "abbreviations": [
+      "HN",
+      "humanin"
+    ],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~Short",
+    "half_life_hours": 2.0,
+    "storage": "Lyophilized: -20C. Reconstituted: refrigerate 14 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Mitochondria-derived protective",
+      "Neuroprotective vs Alzheimers",
+      "Cytoprotective under stress",
+      "Anti-apoptotic"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 0.013,
+    "default_dose_unit": "mg/kg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Livagen",
+    "full_name": "Livagen",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~Short",
+    "half_life_hours": 1.0,
+    "storage": "Room temperature. Sublingual.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Liver bioregulator tetrapeptide",
+      "Gene expression modulation",
+      "Chromatin remodeling",
+      "Hepatic support"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 2,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Methylene Blue",
+    "full_name": "Methylene Blue",
+    "abbreviations": [
+      "MB"
+    ],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~5-6 hrs",
+    "half_life_hours": 5.5,
+    "storage": "Room temperature. Protect from light. Oral or IV.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Mitochondrial electron carrier",
+      "Cognitive enhancer",
+      "Neuroprotective",
+      "Low dose 0.5-1mg/kg"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 10,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "NAD+",
+    "full_name": "Nicotinamide Adenine Dinucleotide",
+    "abbreviations": [
+      "NAD+",
+      "NAD",
+      "nadh"
+    ],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~2 hours",
+    "half_life_hours": 2.0,
+    "storage": "Lyophilized: refrigerate. IV bags: follow medical guidelines.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen (subcutaneous)"
+    ],
+    "benefits": [
+      "Boosts cellular NAD+ levels and enhances mitochondrial function",
+      "Anti-aging (DNA repair, sirtuin activation)",
+      "Increases energy and mental clarity",
+      "Neuroprotective (cognitive support)",
+      "Improves metabolism and insulin sensitivity",
+      "May extend lifespan (animal models)"
+    ],
+    "stacking_info": "Pairs with MOTS-c for mitochondrial health. Often used with Epitalon for anti-aging. Can stack with Semax for cognitive enhancement.",
+    "contraindications": [
+      "Active cancer (theoretical concern with enhanced cellular metabolism)",
+      "Pregnancy/breastfeeding"
+    ],
+    "tags": [
+      "beginner_friendly",
+      "anti_aging",
+      "longevity",
+      "multiple_routes"
+    ],
+    "default_dose": 100,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "biweekly"
+  },
+  {
+    "name": "Pancragen",
+    "full_name": "Pancragen",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~Short",
+    "half_life_hours": 1.0,
+    "storage": "Room temperature. Sublingual.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Pancreas bioregulator",
+      "Beta cell function support",
+      "Insulin production",
+      "Metabolic anti-aging"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 10,
+    "default_dose_unit": "mg",
+    "default_route": "intramuscular",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Pinealon",
+    "full_name": "Pinealon",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~Short",
+    "half_life_hours": 1.0,
+    "storage": "Room temperature. Sublingual or capsule.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Brain/CNS bioregulator",
+      "Neuroprotective tripeptide",
+      "Pineal gland support",
+      "Khavinson protocol"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 5,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Quercetin",
+    "full_name": "Quercetin",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~11-25 hrs",
+    "half_life_hours": 18.0,
+    "storage": "Room temperature. Oral capsule.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Senolytic when combined with dasatinib",
+      "Flavonoid antioxidant",
+      "Anti-inflammatory",
+      "Immune support"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 500,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Rapamycin",
+    "full_name": "Rapamycin",
+    "abbreviations": [
+      "Rapa",
+      "rapalog"
+    ],
+    "brand_names": [
+      "Rapamune"
+    ],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~62 hrs",
+    "half_life_hours": 62.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "mTOR inhibitor for longevity",
+      "Extends lifespan in animals",
+      "Immune modulation",
+      "Anti-aging research"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 5,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Resveratrol",
+    "full_name": "Resveratrol",
+    "abbreviations": [
+      "resv"
+    ],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~1-3 hrs",
+    "half_life_hours": 2.0,
+    "storage": "Room temperature. Protect from light. Oral capsule.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "SIRT1 activator",
+      "Antioxidant polyphenol",
+      "Cardiovascular protection",
+      "Anti-aging supplement"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 250,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Spermidine",
+    "full_name": "Spermidine",
+    "abbreviations": [
+      "spd"
+    ],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~Unknown",
+    "half_life_hours": 4.0,
+    "storage": "Room temperature. Oral capsule.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Autophagy inducer",
+      "Cellular renewal",
+      "Found in wheat germ",
+      "Anti-aging supplement"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 3,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "SS-31",
+    "full_name": "SS-31",
+    "abbreviations": [
+      "Elamipretide",
+      "ss31"
+    ],
+    "brand_names": [
+      "Forzinity"
+    ],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~4 hrs",
+    "half_life_hours": 4.0,
+    "storage": "Lyophilized: refrigerate. Reconstituted: refrigerate 14 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Targets mitochondrial cardiolipin",
+      "Restores cellular energy",
+      "Protects against oxidative damage",
+      "FDA approved Barth syndrome"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 40,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Vesugen",
+    "full_name": "Vesugen",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Anti-Aging & Longevity",
+    "half_life": "~Short",
+    "half_life_hours": 1.0,
+    "storage": "Room temperature. Sublingual.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Vascular bioregulator tripeptide",
+      "Cardiovascular protection",
+      "Vessel health",
+      "Khavinson protocol"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 500,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "cycle"
+  }
+]

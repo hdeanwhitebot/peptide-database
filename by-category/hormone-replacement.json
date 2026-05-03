@@ -1,0 +1,1081 @@
+[
+  {
+    "name": "Anastrozole",
+    "full_name": "Anastrozole",
+    "abbreviations": [
+      "adex",
+      "anastro"
+    ],
+    "brand_names": [
+      "Arimidex"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~46 hrs",
+    "half_life_hours": 46.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Aromatase inhibitor",
+      "Controls estrogen on TRT",
+      "Breast cancer treatment",
+      "Oral tablet"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 1,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Bi-Est (Compounded)",
+    "full_name": "Bi-Est (Compounded)",
+    "abbreviations": [
+      "BiEst"
+    ],
+    "brand_names": [],
+    "category": "Hormone Replacement",
+    "half_life": "~Varies",
+    "half_life_hours": 12.0,
+    "storage": "Refrigerate. Compounded cream.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "80/20 estriol/estradiol blend",
+      "Compounded BHRT cream",
+      "Customized dosing",
+      "Topical application"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 2,
+    "default_dose_unit": "mg",
+    "default_route": "sublingual",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Bicalutamide",
+    "full_name": "Bicalutamide",
+    "abbreviations": [
+      "Bica"
+    ],
+    "brand_names": [
+      "Casodex"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~6 days",
+    "half_life_hours": 144.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Non-steroidal anti-androgen",
+      "MTF HRT alternative to spiro",
+      "No diuretic effects",
+      "50mg daily"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 50,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Cyproterone Acetate",
+    "full_name": "Cyproterone Acetate",
+    "abbreviations": [
+      "CPA"
+    ],
+    "brand_names": [
+      "Androcur"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~40 hrs",
+    "half_life_hours": 40.0,
+    "storage": "Room temperature. Oral tablet. Not available in US.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Potent anti-androgen",
+      "Used in MTF HRT outside US",
+      "Also progestogenic",
+      "12.5-50mg daily"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 12.5,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Degarelix",
+    "full_name": "Degarelix",
+    "abbreviations": [],
+    "brand_names": [
+      "Firmagon"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~53 days",
+    "half_life_hours": 1272.0,
+    "storage": "Room temperature. Reconstitute before injection.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "GnRH antagonist",
+      "Advanced prostate cancer",
+      "Rapid testosterone suppression",
+      "No initial flare"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 240,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "cycle"
+  },
+  {
+    "name": "Desmopressin",
+    "full_name": "Desmopressin",
+    "abbreviations": [
+      "DDAVP"
+    ],
+    "brand_names": [
+      "DDAVP",
+      "Stimate"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~2-3 hrs",
+    "half_life_hours": 2.5,
+    "storage": "Refrigerate. Nasal: room temp.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Diabetes insipidus treatment",
+      "Reduces bedwetting",
+      "Hemophilia A bleeding control",
+      "Nasal spray or injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 20,
+    "default_dose_unit": "mcg",
+    "default_route": "nasal",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "DHEA",
+    "full_name": "DHEA",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Hormone Replacement",
+    "half_life": "~7-22 hrs",
+    "half_life_hours": 15.0,
+    "storage": "Room temperature. Oral capsule or cream.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Adrenal hormone precursor",
+      "Supports testosterone/estrogen",
+      "Anti-aging hormone",
+      "Oral or topical"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 50,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Estradiol",
+    "full_name": "Estradiol",
+    "abbreviations": [
+      "e2",
+      "estro"
+    ],
+    "brand_names": [
+      "Estrace",
+      "Vivelle"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~12-36 hrs",
+    "half_life_hours": 24.0,
+    "storage": "Room temperature. Patches: do not refrigerate.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Primary estrogen hormone",
+      "Menopause HRT",
+      "Bone health",
+      "Oral, patch, or injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 0.5,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Estradiol Cypionate (Injectable)",
+    "full_name": "Estradiol Cypionate (Injectable)",
+    "abbreviations": [],
+    "brand_names": [
+      "Depo-Estradiol"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~8-10 days",
+    "half_life_hours": 216.0,
+    "storage": "Room temperature. Multi-dose vial.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Long-acting injectable estradiol",
+      "MTF HRT",
+      "Every 1-2 weeks",
+      "Smooth estrogen levels"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 3.0,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Estradiol Valerate (Injectable)",
+    "full_name": "Estradiol Valerate (Injectable)",
+    "abbreviations": [],
+    "brand_names": [
+      "Delestrogen"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~3-5 days",
+    "half_life_hours": 96.0,
+    "storage": "Room temperature. Multi-dose vial.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Injectable estradiol ester",
+      "MTF HRT and menopause",
+      "IM or SubQ every 5-7 days",
+      "Higher bioavailability than oral"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 4.0,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Estriol",
+    "full_name": "Estriol",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Hormone Replacement",
+    "half_life": "~6-9 hrs",
+    "half_life_hours": 7.5,
+    "storage": "Room temperature or refrigerate depending on form.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Weakest natural estrogen",
+      "Vaginal atrophy treatment",
+      "Compounded BHRT",
+      "Topical or vaginal cream"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 2.0,
+    "default_dose_unit": "mg",
+    "default_route": "sublingual",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Exemestane",
+    "full_name": "Exemestane",
+    "abbreviations": [
+      "Aromasin"
+    ],
+    "brand_names": [
+      "Aromasin"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~24 hrs",
+    "half_life_hours": 24.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Aromatase inhibitor (steroidal)",
+      "Irreversible estrogen reduction",
+      "Alternative to anastrozole",
+      "Used on TRT to control E2"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 25.0,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Glucagon",
+    "full_name": "Glucagon",
+    "abbreviations": [],
+    "brand_names": [
+      "GlucaGen",
+      "Baqsimi"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~8-18 min",
+    "half_life_hours": 0.2,
+    "storage": "Room temperature (Baqsimi). Injection: refrigerate.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Hypoglycemia rescue",
+      "Raises blood sugar rapidly",
+      "Emergency use",
+      "Injection or nasal"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 1.0,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Goserelin",
+    "full_name": "Goserelin",
+    "abbreviations": [],
+    "brand_names": [
+      "Zoladex"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~4 hrs",
+    "half_life_hours": 4.0,
+    "storage": "Room temperature. SC implant.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "GnRH agonist implant",
+      "Prostate cancer",
+      "Breast cancer",
+      "Endometriosis"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 3.6,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Insulin (Long-Acting)",
+    "full_name": "Insulin (Long-Acting)",
+    "abbreviations": [
+      "Lantus",
+      "Tresiba"
+    ],
+    "brand_names": [
+      "Lantus",
+      "Toujeo",
+      "Tresiba",
+      "Levemir"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~24+ hrs",
+    "half_life_hours": 24.0,
+    "storage": "Refrigerate unused. In-use: room temp 28-42 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Basal insulin analog",
+      "24-hour blood sugar coverage",
+      "Once daily injection",
+      "Type 1 and 2 diabetes"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 0.15,
+    "default_dose_unit": "units/kg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Insulin (Rapid-Acting)",
+    "full_name": "Insulin (Rapid-Acting)",
+    "abbreviations": [
+      "Humalog",
+      "NovoLog"
+    ],
+    "brand_names": [
+      "Humalog",
+      "NovoLog",
+      "Fiasp"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~3-5 hrs",
+    "half_life_hours": 4.0,
+    "storage": "Refrigerate unused. In-use: room temp 28 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Rapid-acting insulin analog",
+      "Mealtime blood sugar control",
+      "Type 1 and 2 diabetes",
+      "SubQ injection or pump"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 4,
+    "default_dose_unit": "units",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Lanreotide",
+    "full_name": "Lanreotide",
+    "abbreviations": [],
+    "brand_names": [
+      "Somatuline Depot"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~23-30 days",
+    "half_life_hours": 648.0,
+    "storage": "Refrigerate. Deep SubQ injection.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Long-acting somatostatin analog",
+      "Neuroendocrine tumors",
+      "Acromegaly",
+      "Monthly injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 120,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "biweekly"
+  },
+  {
+    "name": "Leuprolide",
+    "full_name": "Leuprolide",
+    "abbreviations": [],
+    "brand_names": [
+      "Lupron"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~3 hrs",
+    "half_life_hours": 3.0,
+    "storage": "Refrigerate. Depot: room temp.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "GnRH agonist",
+      "Prostate cancer",
+      "Endometriosis",
+      "Precocious puberty"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 7.5,
+    "default_dose_unit": "mg",
+    "default_route": "intramuscular",
+    "default_frequency": "monthly"
+  },
+  {
+    "name": "Levothyroxine (T4)",
+    "full_name": "Levothyroxine (T4)",
+    "abbreviations": [
+      "T4"
+    ],
+    "brand_names": [
+      "Synthroid",
+      "Levoxyl"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~6-7 days",
+    "half_life_hours": 156.0,
+    "storage": "Room temperature. Protect from moisture and light.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Synthetic thyroid hormone",
+      "Most common thyroid Rx",
+      "Converts to T3 in body",
+      "Daily oral tablet"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 75,
+    "default_dose_unit": "mcg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Liothyronine (T3)",
+    "full_name": "Liothyronine (T3)",
+    "abbreviations": [
+      "T3"
+    ],
+    "brand_names": [
+      "Cytomel"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~2.5 days",
+    "half_life_hours": 60.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Active thyroid hormone",
+      "Faster than T4",
+      "Metabolism and energy",
+      "Hypothyroidism optimization"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 25,
+    "default_dose_unit": "mcg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Medroxyprogesterone",
+    "full_name": "Medroxyprogesterone",
+    "abbreviations": [
+      "MPA"
+    ],
+    "brand_names": [
+      "Provera",
+      "Depo-Provera"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~30 hrs oral, ~50 days depot",
+    "half_life_hours": 30.0,
+    "storage": "Room temperature. Oral or IM injection.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Synthetic progestogen",
+      "Menopause HRT",
+      "Depo injection for contraception",
+      "Oral or IM"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 150,
+    "default_dose_unit": "mg",
+    "default_route": "intramuscular",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Nandrolone Decanoate",
+    "full_name": "Nandrolone Decanoate",
+    "abbreviations": [
+      "Deca",
+      "Nand"
+    ],
+    "brand_names": [
+      "Deca-Durabolin"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~6-12 days",
+    "half_life_hours": 216.0,
+    "storage": "Room temperature. IM injection.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Joint and collagen support",
+      "Wasting conditions",
+      "Enhanced recovery",
+      "Bone density"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 100,
+    "default_dose_unit": "mg",
+    "default_route": "intramuscular",
+    "default_frequency": "biweekly"
+  },
+  {
+    "name": "Octreotide",
+    "full_name": "Octreotide",
+    "abbreviations": [],
+    "brand_names": [
+      "Sandostatin"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~1.5 hrs",
+    "half_life_hours": 1.5,
+    "storage": "Refrigerate. Long-acting: room temp.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Somatostatin analog",
+      "Acromegaly treatment",
+      "Carcinoid tumors",
+      "VIPomas"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 100,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Pregnenolone",
+    "full_name": "Pregnenolone",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Hormone Replacement",
+    "half_life": "~1-2 hrs",
+    "half_life_hours": 1.5,
+    "storage": "Room temperature. Oral capsule.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Master hormone precursor",
+      "Supports all steroid hormones",
+      "Cognitive function",
+      "Oral or sublingual"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 50,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Progesterone",
+    "full_name": "Progesterone",
+    "abbreviations": [
+      "prog"
+    ],
+    "brand_names": [
+      "Prometrium"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~16-18 hrs",
+    "half_life_hours": 17.0,
+    "storage": "Room temperature or refrigerate depending on form.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Female hormone replacement",
+      "Supports pregnancy",
+      "Menopause symptoms",
+      "Oral, topical, or injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 5,
+    "default_dose_unit": "mg",
+    "default_route": "intramuscular",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Proviron (Mesterolone)",
+    "full_name": "Proviron (Mesterolone)",
+    "abbreviations": [
+      "Mesterolone"
+    ],
+    "brand_names": [],
+    "category": "Hormone Replacement",
+    "half_life": "~12 hrs",
+    "half_life_hours": 12.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "DHT derivative",
+      "Binds SHBG to free testosterone",
+      "Mild anti-estrogen",
+      "Improves libido and mood on TRT"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 50,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Raloxifene",
+    "full_name": "Raloxifene",
+    "abbreviations": [],
+    "brand_names": [
+      "Evista"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~28 hrs",
+    "half_life_hours": 28.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "SERM for gynecomastia",
+      "Osteoporosis prevention",
+      "No testosterone suppression",
+      "Preferred over tamoxifen for gyno"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 60,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Spironolactone",
+    "full_name": "Spironolactone",
+    "abbreviations": [
+      "Spiro"
+    ],
+    "brand_names": [
+      "Aldactone"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~1.4 hrs (active metabolite ~16 hrs)",
+    "half_life_hours": 16.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Anti-androgen for MTF HRT",
+      "Potassium-sparing diuretic",
+      "Blocks testosterone receptors",
+      "50-200mg daily"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 50,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Tamoxifen",
+    "full_name": "Tamoxifen",
+    "abbreviations": [
+      "Nolvadex",
+      "nolva"
+    ],
+    "brand_names": [
+      "Nolvadex"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~5-7 days",
+    "half_life_hours": 144.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "SERM for PCT",
+      "Blocks estrogen at breast tissue",
+      "Gynecomastia prevention/treatment",
+      "Stimulates LH/FSH"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 20,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Testosterone Cream/Gel",
+    "full_name": "Testosterone Cream/Gel",
+    "abbreviations": [
+      "Test Cream",
+      "AndroGel"
+    ],
+    "brand_names": [
+      "AndroGel",
+      "Testim",
+      "Natesto"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~10-100 min absorption",
+    "half_life_hours": 2.0,
+    "storage": "Room temperature. Topical. Avoid skin contact transfer.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Topical testosterone",
+      "Daily application",
+      "Steady-state in 2-4 weeks",
+      "Scrotal or non-scrotal application"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 50,
+    "default_dose_unit": "mg",
+    "default_route": "topical",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Testosterone Cypionate",
+    "full_name": "Testosterone Cypionate",
+    "abbreviations": [
+      "Test C",
+      "TC",
+      "test cyp"
+    ],
+    "brand_names": [
+      "Depo-Testosterone"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~8 days",
+    "half_life_hours": 192.0,
+    "storage": "Room temperature. Multi-dose vial.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Most common US TRT injection",
+      "Restores testosterone levels",
+      "Energy/libido/muscle",
+      "Weekly or biweekly"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 100,
+    "default_dose_unit": "mg",
+    "default_route": "intramuscular",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Testosterone Enanthate",
+    "full_name": "Testosterone Enanthate",
+    "abbreviations": [
+      "Test E",
+      "TE"
+    ],
+    "brand_names": [
+      "Delatestryl"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~4.5 days",
+    "half_life_hours": 108.0,
+    "storage": "Room temperature. Multi-dose vial.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Similar to cypionate",
+      "Slightly shorter half-life",
+      "Popular worldwide",
+      "IM or SubQ"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 100,
+    "default_dose_unit": "mg",
+    "default_route": "intramuscular",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Testosterone Undecanoate",
+    "full_name": "Testosterone Undecanoate",
+    "abbreviations": [
+      "Test U"
+    ],
+    "brand_names": [
+      "Aveed",
+      "Nebido",
+      "Jatenzo"
+    ],
+    "category": "Hormone Replacement",
+    "half_life": "~21 days (injection)",
+    "half_life_hours": 504.0,
+    "storage": "Room temperature. IM injection or oral capsule.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Long-acting testosterone",
+      "10-14 week injection cycle (Aveed)",
+      "Oral form available (Jatenzo)",
+      "Less frequent dosing"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 750,
+    "default_dose_unit": "mg",
+    "default_route": "intramuscular",
+    "default_frequency": "biweekly"
+  }
+]

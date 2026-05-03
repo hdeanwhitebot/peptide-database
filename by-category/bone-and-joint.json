@@ -1,0 +1,159 @@
+[
+  {
+    "name": "Abaloparatide",
+    "full_name": "Abaloparatide",
+    "abbreviations": [],
+    "brand_names": [
+      "Tymlos"
+    ],
+    "category": "Bone & Joint",
+    "half_life": "~1 hr",
+    "half_life_hours": 1.0,
+    "storage": "Refrigerate. Pen: room temp 30 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "PTHrP analog",
+      "Builds new bone",
+      "Postmenopausal osteoporosis",
+      "Daily SubQ injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 80,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Calcitonin (Salmon)",
+    "full_name": "Calcitonin (Salmon)",
+    "abbreviations": [],
+    "brand_names": [
+      "Miacalcin",
+      "Fortical"
+    ],
+    "category": "Bone & Joint",
+    "half_life": "~1 hr",
+    "half_life_hours": 1.0,
+    "storage": "Refrigerate. Nasal spray: room temp.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Bone resorption inhibitor",
+      "Osteoporosis treatment",
+      "Paget disease",
+      "Hypercalcemia"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 100,
+    "default_dose_unit": "iu",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Denosumab",
+    "full_name": "Denosumab",
+    "abbreviations": [],
+    "brand_names": [
+      "Prolia",
+      "Xgeva"
+    ],
+    "category": "Bone & Joint",
+    "half_life": "~26 days",
+    "half_life_hours": 624.0,
+    "storage": "Refrigerate. Pre-filled syringe.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "RANKL inhibitor",
+      "Osteoporosis prevention",
+      "Every 6 months SubQ",
+      "Do not stop abruptly"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 120,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "cycle"
+  },
+  {
+    "name": "Pentosan Polysulfate",
+    "full_name": "Pentosan Polysulfate",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Bone & Joint",
+    "half_life": "~24 hrs",
+    "half_life_hours": 24.0,
+    "storage": "Room temperature. Pre-mixed vial.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Anti-inflammatory for OA",
+      "Inhibits metalloprotease",
+      "Cartilage protection",
+      "SubQ or IM injection"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 300,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Teriparatide",
+    "full_name": "Teriparatide",
+    "abbreviations": [
+      "PTH"
+    ],
+    "brand_names": [
+      "Forteo"
+    ],
+    "category": "Bone & Joint",
+    "half_life": "~1 hr",
+    "half_life_hours": 1.0,
+    "storage": "Refrigerate pen. Use within 28 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Builds new bone",
+      "FDA approved osteoporosis",
+      "Daily SubQ injection",
+      "Reduces fracture risk"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 20,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "name": "ARA-290",
+    "full_name": "ARA-290",
+    "abbreviations": [
+      "Cibinetide"
+    ],
+    "brand_names": [],
+    "category": "Healing & Recovery",
+    "half_life": "~2 hrs",
+    "half_life_hours": 2.0,
+    "storage": "Lyophilized: refrigerate. Reconstituted: refrigerate 14 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "EPO-derived tissue-protective",
+      "Neuropathy treatment",
+      "Anti-inflammatory",
+      "Non-erythropoietic"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 4,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "B7-33",
+    "full_name": "B7-33",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Healing & Recovery",
+    "half_life": "~Unknown",
+    "half_life_hours": 4.0,
+    "storage": "Lyophilized: refrigerate.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Single-chain relaxin analog",
+      "Activates RXFP1",
+      "Anti-fibrotic effects",
+      "Cardioprotective"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 0.25,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "BPC-157",
+    "full_name": "Body Protection Compound-157",
+    "abbreviations": [
+      "BPC",
+      "bpc157",
+      "daddy peptide"
+    ],
+    "brand_names": [],
+    "category": "Healing & Recovery",
+    "half_life": "~4 hours",
+    "half_life_hours": 4.0,
+    "storage": "Lyophilized: refrigerate, 1-2 years. Reconstituted: refrigerate, use within 30 days.",
+    "reconstitution": "5 mg vial + 2 mL BAC water = 2.5 mg/mL. 0.1 mL = 250 mcg.",
+    "injection_sites": [
+      "Near injury site (for localized healing)",
+      "Abdomen (for systemic/gut healing)"
+    ],
+    "benefits": [
+      "Accelerates healing of tendons, ligaments, muscles, and bones",
+      "Promotes angiogenesis (new blood vessel formation)",
+      "Protects gut lining (used for IBS, leaky gut, ulcers)",
+      "Anti-inflammatory",
+      "Neuroprotective effects (brain/nerve healing)",
+      "Safe with minimal side effects"
+    ],
+    "stacking_info": "Best stacked with TB-500 (synergistic healing, most popular combo). Pairs with GHK-Cu for skin/tissue repair. Often used alongside CJC-1295/Ipamorelin for recovery + growth.",
+    "contraindications": [
+      "Active cancer (theoretical concern due to angiogenesis promotion)",
+      "Pregnancy/breastfeeding"
+    ],
+    "tags": [
+      "beginner_friendly",
+      "popular_stack",
+      "minimal_side_effects",
+      "healing"
+    ],
+    "default_dose": 500,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "BPC-157 + TB-500 Blend",
+    "full_name": "BPC-157 + TB-500 Blend",
+    "abbreviations": [
+      "Wolverine Stack",
+      "wolverine",
+      "healing stack",
+      "the stack"
+    ],
+    "brand_names": [],
+    "category": "Healing & Recovery",
+    "half_life": "~Varies",
+    "half_life_hours": 4.0,
+    "storage": "Lyophilized: refrigerate. Reconstituted: refrigerate 28 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Synergistic tissue repair",
+      "BPC local + TB systemic",
+      "Most popular blend",
+      "Enhanced healing"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 500,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "TB-500",
+    "full_name": "Thymosin Beta-4 (TB-500 is the synthetic commercial fragment)",
+    "abbreviations": [
+      "TB4",
+      "TB-500",
+      "tb",
+      "tb500"
+    ],
+    "brand_names": [],
+    "category": "Healing & Recovery",
+    "half_life": "~2.5 hours",
+    "half_life_hours": 2.5,
+    "storage": "Lyophilized: refrigerate, 2 years. Reconstituted: refrigerate, 30 days.",
+    "reconstitution": "5 mg vial + 2 mL BAC water = 2.5 mg/mL. 0.8 mL = 2 mg.",
+    "injection_sites": [
+      "Abdomen",
+      "Thigh (systemic healing)",
+      "Near injury site (optional, as it is systemic)"
+    ],
+    "benefits": [
+      "Promotes tissue regeneration (muscle, tendon, ligament)",
+      "Reduces inflammation",
+      "Enhances endothelial cell migration (angiogenesis)",
+      "Accelerates wound healing",
+      "Neuroprotective (brain injury recovery)",
+      "Improves hair growth (off-label)"
+    ],
+    "stacking_info": "Best stacked with BPC-157 (most popular healing combo). Pairs with GHK-Cu for skin/collagen. Can stack with CJC-1295/Ipamorelin for growth + healing.",
+    "contraindications": [
+      "Active cancer (theoretical concern due to angiogenesis promotion)",
+      "Pregnancy/breastfeeding"
+    ],
+    "tags": [
+      "beginner_friendly",
+      "popular_stack",
+      "healing"
+    ],
+    "default_dose": 500,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Teduglutide",
+    "full_name": "Teduglutide",
+    "abbreviations": [],
+    "brand_names": [
+      "Gattex"
+    ],
+    "category": "Healing & Recovery",
+    "half_life": "~2 hrs",
+    "half_life_hours": 2.0,
+    "storage": "Lyophilized: refrigerate. Reconstituted: use within 3 hours.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "GLP-2 analog",
+      "Short bowel syndrome",
+      "Intestinal adaptation",
+      "Reduces parenteral nutrition need"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 0.05,
+    "default_dose_unit": "mg/kg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  }
+]

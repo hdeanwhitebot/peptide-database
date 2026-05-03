@@ -1,0 +1,209 @@
+[
+  {
+    "name": "Glow Stack",
+    "full_name": "Glow Stack (G-Low) — GHK-Cu + BPC-157 + TB-500",
+    "abbreviations": [
+      "glow",
+      "g-low",
+      "glow stack",
+      "glow peptide stack"
+    ],
+    "brand_names": [],
+    "category": "Blend",
+    "half_life": "Varies by component",
+    "half_life_hours": null,
+    "storage": null,
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Anti-aging powerhouse: collagen synthesis and skin firmness",
+      "Hair growth stimulation (GHK-Cu)",
+      "Tissue repair and wound healing",
+      "Inflammation reduction",
+      "Combines copper peptide benefits with Wolverine Stack foundation"
+    ],
+    "stacking_info": "Add KPV to upgrade to Klow Blend for gut/skin inflammation support. Similar to Klow but without KPV.",
+    "contraindications": [
+      "Avoid if active cancer",
+      "Wilson disease caution (copper from GHK-Cu)"
+    ],
+    "tags": [
+      "blend",
+      "anti-aging",
+      "collagen",
+      "skin",
+      "glow"
+    ],
+    "default_dose": 0.1,
+    "default_dose_unit": "ml",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Klow Blend",
+    "full_name": "Klow Blend (K-Low / Radiance Recovery Blend) — GHK-Cu + KPV + BPC-157 + TB-500",
+    "abbreviations": [
+      "klow",
+      "k-low",
+      "k low",
+      "radiance recovery blend",
+      "radiance recovery",
+      "klow blend"
+    ],
+    "brand_names": [],
+    "category": "Blend",
+    "half_life": "Varies by component",
+    "half_life_hours": null,
+    "storage": null,
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Comprehensive tissue regeneration and injury healing",
+      "Anti-inflammatory (KPV targets gut and skin inflammation)",
+      "Skin health, collagen synthesis, and anti-aging (GHK-Cu)",
+      "Gut health and intestinal barrier support",
+      "Musculoskeletal recovery",
+      "Combines local (BPC-157) and systemic (TB-500) healing"
+    ],
+    "stacking_info": "Full stack — most comprehensive healing/anti-aging blend. Components: GHK-Cu + KPV + BPC-157 + TB-500. Upgrade from Glow Stack by adding KPV for gut/skin inflammation.",
+    "contraindications": [
+      "Avoid if active cancer",
+      "Wilson disease caution (copper from GHK-Cu)"
+    ],
+    "tags": [
+      "blend",
+      "healing",
+      "anti-aging",
+      "gut_health",
+      "skin"
+    ],
+    "default_dose": 0.1,
+    "default_dose_unit": "ml",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Longevity Stack",
+    "full_name": "Longevity Stack (NAD+ + NMN + Resveratrol)",
+    "abbreviations": [
+      "longevity stack",
+      "the five",
+      "nad stack"
+    ],
+    "brand_names": [],
+    "category": "Blend",
+    "half_life": "Varies by component",
+    "half_life_hours": null,
+    "storage": null,
+    "reconstitution": null,
+    "injection_sites": [],
+    "benefits": [
+      "Core longevity protocol",
+      "NAD+ for cellular energy and DNA repair",
+      "NMN as oral NAD+ precursor",
+      "Resveratrol for sirtuin activation",
+      "Supports mitochondrial function and anti-aging"
+    ],
+    "stacking_info": "Can add Spermidine and Rapamycin for expanded protocol (\"The Five\").",
+    "contraindications": [
+      "Resveratrol may interact with blood thinners",
+      "Take resveratrol with fat for absorption"
+    ],
+    "tags": [
+      "blend",
+      "longevity",
+      "anti-aging",
+      "NAD+"
+    ],
+    "default_dose": 500,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Russian Cognitive Stack",
+    "full_name": "Russian Cognitive Stack (Semax + Selank)",
+    "abbreviations": [
+      "russian stack",
+      "cognitive stack",
+      "semax selank"
+    ],
+    "brand_names": [],
+    "category": "Blend",
+    "half_life": "Varies by component",
+    "half_life_hours": null,
+    "storage": null,
+    "reconstitution": null,
+    "injection_sites": [
+      "Intranasal"
+    ],
+    "benefits": [
+      "Focus and mental energy (Semax — BDNF boost)",
+      "Calm anxiety reduction without sedation (Selank)",
+      "Memory enhancement",
+      "Balanced cognitive enhancement"
+    ],
+    "stacking_info": "Can upgrade Semax to N-Acetyl Semax Amidate for enhanced potency.",
+    "contraindications": [
+      "Cycle both components to avoid tolerance"
+    ],
+    "tags": [
+      "blend",
+      "nootropic",
+      "cognitive",
+      "focus"
+    ],
+    "default_dose": 400,
+    "default_dose_unit": "mcg",
+    "default_route": "nasal",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Standard TRT Protocol",
+    "full_name": "Standard TRT Protocol (Testosterone Cypionate + HCG + Anastrozole)",
+    "abbreviations": [
+      "trt protocol",
+      "trt stack"
+    ],
+    "brand_names": [],
+    "category": "Blend",
+    "half_life": "Varies by component",
+    "half_life_hours": null,
+    "storage": null,
+    "reconstitution": null,
+    "injection_sites": [
+      "Glute",
+      "Thigh",
+      "Deltoid"
+    ],
+    "benefits": [
+      "Complete testosterone replacement therapy",
+      "Test Cyp for testosterone restoration",
+      "HCG for testicular preservation and fertility",
+      "Anastrozole for estrogen control"
+    ],
+    "stacking_info": "Add finasteride for hair protection. Add tadalafil daily for cardiovascular/ED benefits.",
+    "contraindications": [
+      "Requires regular blood work",
+      "Monitor hematocrit, PSA, estradiol"
+    ],
+    "tags": [
+      "blend",
+      "TRT",
+      "mens_health",
+      "testosterone"
+    ],
+    "default_dose": 100,
+    "default_dose_unit": "mg",
+    "default_route": "intramuscular",
+    "default_frequency": "weekly"
+  }
+]

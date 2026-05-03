@@ -1,0 +1,267 @@
+[
+  {
+    "name": "Afamelanotide",
+    "full_name": "Afamelanotide",
+    "abbreviations": [],
+    "brand_names": [
+      "Scenesse"
+    ],
+    "category": "Cosmetic & Skin",
+    "half_life": "~15 hrs",
+    "half_life_hours": 15.0,
+    "storage": "Refrigerate. SC implant.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Alpha-MSH analog implant",
+      "Erythropoietic protoporphyria",
+      "Increases melanin",
+      "SC implant bimonthly"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 16,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "cycle"
+  },
+  {
+    "name": "AHK-Cu",
+    "full_name": "AHK-Cu",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Cosmetic & Skin",
+    "half_life": "~Topical",
+    "half_life_hours": 0.0,
+    "storage": "Room temperature. Topical serum.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Copper tripeptide variant",
+      "Skin renewal",
+      "Hair follicle support",
+      "Topical anti-aging"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 3,
+    "default_dose_unit": "ml",
+    "default_route": "topical",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Argireline",
+    "full_name": "Argireline",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Cosmetic & Skin",
+    "half_life": "~Topical",
+    "half_life_hours": 0.0,
+    "storage": "Room temperature. Topical serum.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Botox alternative topical",
+      "Reduces muscle contraction wrinkles",
+      "Acetyl hexapeptide-3",
+      "Non-invasive anti-aging"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 10,
+    "default_dose_unit": "mg",
+    "default_route": "topical",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Matrixyl 3000",
+    "full_name": "Matrixyl 3000",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Cosmetic & Skin",
+    "half_life": "~Topical",
+    "half_life_hours": 0.0,
+    "storage": "Room temperature. Topical serum.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Collagen synthesis stimulator",
+      "Proven anti-aging active",
+      "Pal-Tripeptide-1 + Pal-Tetrapeptide-7",
+      "Dermal remodeling"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 5,
+    "default_dose_unit": "mg",
+    "default_route": "topical",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Pal-GHK",
+    "full_name": "Pal-GHK",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Cosmetic & Skin",
+    "half_life": "~Topical",
+    "half_life_hours": 0.0,
+    "storage": "Room temperature. Topical serum.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Lipophilic GHK for skin",
+      "ECM remodeling",
+      "Fibroblast activation",
+      "Dermal delivery"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 50,
+    "default_dose_unit": "mcg",
+    "default_route": "topical",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "PTD-DBM",
+    "full_name": "PTD-DBM",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Cosmetic & Skin",
+    "half_life": "~Unknown",
+    "half_life_hours": 4.0,
+    "storage": "Refrigerate. Topical use.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Wnt/beta-catenin hair growth",
+      "Inhibits CXXC5",
+      "Restores hair follicles",
+      "Topical for alopecia"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 0.75,
+    "default_dose_unit": "mg/ml",
+    "default_route": "topical",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "SNAP-8",
+    "full_name": "SNAP-8",
+    "abbreviations": [
+      "SNAP8"
+    ],
+    "brand_names": [],
+    "category": "Cosmetic & Skin",
+    "half_life": "~Topical",
+    "half_life_hours": 0.0,
+    "storage": "Room temperature. Topical.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Reduces wrinkles 62%",
+      "Inhibits SNARE complex",
+      "Topical application",
+      "Next-gen Argireline"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 10,
+    "default_dose_unit": "%",
+    "default_route": "topical",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Syn-Ake",
+    "full_name": "Syn-Ake",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Cosmetic & Skin",
+    "half_life": "~Topical",
+    "half_life_hours": 0.0,
+    "storage": "Room temperature. Topical serum.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Snake venom-mimicking peptide",
+      "Blocks acetylcholine",
+      "Wrinkle reduction",
+      "Tripeptide-3"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 2,
+    "default_dose_unit": "%",
+    "default_route": "topical",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Syn-Coll",
+    "full_name": "Syn-Coll",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Cosmetic & Skin",
+    "half_life": "~Topical",
+    "half_life_hours": 0.0,
+    "storage": "Room temperature. Topical serum.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Mimics TGF-beta",
+      "Stimulates collagen synthesis",
+      "Palmitoyl Tripeptide-5",
+      "Anti-aging skincare"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 1,
+    "default_dose_unit": "%",
+    "default_route": "topical",
+    "default_frequency": "daily"
+  }
+]

@@ -1,0 +1,404 @@
+[
+  {
+    "name": "5-Amino-1MQ",
+    "full_name": "5-Amino-1-Methylquinolinium (NNMT Inhibitor)",
+    "abbreviations": [
+      "5A1MQ"
+    ],
+    "brand_names": [],
+    "category": "Metabolism & Fat Loss",
+    "half_life": "~4-6 hours",
+    "half_life_hours": 5.0,
+    "storage": "Refrigerate after reconstitution.",
+    "reconstitution": "50 mg vial + 1 mL BAC water = 50 mg/mL. 1 mL = 50 mg.",
+    "injection_sites": [
+      "Abdomen"
+    ],
+    "benefits": [
+      "Blocks NNMT enzyme, increases NAD+, boosts cellular metabolism",
+      "Enhances fat oxidation",
+      "Improves insulin sensitivity",
+      "May increase energy expenditure",
+      "Research is early-stage (mostly animal studies)"
+    ],
+    "stacking_info": "Pairs with AOD-9604 for fat mobilization + metabolism boost. Can stack with GLP-1 agonists for weight loss synergy.",
+    "contraindications": [
+      "Limited human safety data",
+      "Pregnancy/breastfeeding",
+      "Liver disease (theoretical)"
+    ],
+    "tags": [
+      "advanced",
+      "research_stage",
+      "metabolism"
+    ],
+    "default_dose": 25,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Adipotide",
+    "full_name": "Adipotide",
+    "abbreviations": [
+      "FTPP"
+    ],
+    "brand_names": [],
+    "category": "Metabolism & Fat Loss",
+    "half_life": "~Unknown",
+    "half_life_hours": 4.0,
+    "storage": "Lyophilized: -20C. Reconstituted: refrigerate 7 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Targets fat cell blood supply",
+      "Adipose tissue apoptosis",
+      "Significant fat reduction",
+      "Monitor kidney function"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 250,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "AICAR",
+    "full_name": "AICAR",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Metabolism & Fat Loss",
+    "half_life": "~2-3 hrs",
+    "half_life_hours": 2.5,
+    "storage": "Lyophilized: refrigerate. Reconstituted: refrigerate 28 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "AMPK activator exercise mimetic",
+      "Enhances endurance",
+      "Fat oxidation",
+      "Insulin sensitivity"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 25,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "AOD-9604",
+    "full_name": "Anti-Obesity Drug 9604 (hGH Fragment 177-191)",
+    "abbreviations": [
+      "AOD",
+      "aod9604",
+      "frag"
+    ],
+    "brand_names": [],
+    "category": "Metabolism & Fat Loss",
+    "half_life": "~30 minutes",
+    "half_life_hours": 0.5,
+    "storage": "Lyophilized: refrigerate, 1-2 years. Reconstituted: refrigerate, 30 days.",
+    "reconstitution": "2 mg vial + 2 mL BAC water = 1 mg/mL. 0.3 mL = 300 mcg.",
+    "injection_sites": [
+      "Abdomen (adipose tissue)"
+    ],
+    "benefits": [
+      "Stimulates lipolysis (fat breakdown) without affecting blood sugar",
+      "Targets adipose tissue selectively",
+      "Does NOT increase IGF-1 (safer than GH)",
+      "Promotes fat oxidation",
+      "May support cartilage repair (emerging research)"
+    ],
+    "stacking_info": "Pairs with GLP-1s for appetite suppression + fat mobilization. Can stack with CJC-1295/Ipamorelin for muscle preservation. Often used with 5-Amino-1MQ for metabolic enhancement.",
+    "contraindications": [
+      "Active cancer",
+      "Pregnancy/breastfeeding"
+    ],
+    "tags": [
+      "beginner_friendly",
+      "fat_loss",
+      "minimal_side_effects"
+    ],
+    "default_dose": 400,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Berberine",
+    "full_name": "Berberine",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Metabolism & Fat Loss",
+    "half_life": "~Several hrs",
+    "half_life_hours": 4.0,
+    "storage": "Room temperature. Oral capsule.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Natural AMPK activator",
+      "Blood sugar control",
+      "Alternative to metformin",
+      "Gut health"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 500,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "HGH Fragment 176-191",
+    "full_name": "HGH Fragment 176-191",
+    "abbreviations": [
+      "HGH Frag",
+      "Frag"
+    ],
+    "brand_names": [],
+    "category": "Metabolism & Fat Loss",
+    "half_life": "~30 min",
+    "half_life_hours": 0.5,
+    "storage": "Lyophilized: refrigerate. Reconstituted: refrigerate 28 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Targeted fat burning",
+      "No blood sugar impact",
+      "Promotes lipolysis",
+      "No IGF-1 effect"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 350,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Lipo-C (MIC)",
+    "full_name": "Lipo-C (MIC)",
+    "abbreviations": [
+      "MIC",
+      "Lipo-B"
+    ],
+    "brand_names": [],
+    "category": "Metabolism & Fat Loss",
+    "half_life": "~Varies",
+    "half_life_hours": 8.0,
+    "storage": "Refrigerate. Pre-mixed multi-dose vial.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Fat metabolism support",
+      "Liver detoxification",
+      "Energy boost",
+      "Weight loss clinic staple"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 1,
+    "default_dose_unit": "ml",
+    "default_route": "intramuscular",
+    "default_frequency": "weekly"
+  },
+  {
+    "name": "Metformin",
+    "full_name": "Metformin",
+    "abbreviations": [],
+    "brand_names": [
+      "Glucophage"
+    ],
+    "category": "Metabolism & Fat Loss",
+    "half_life": "~6 hrs",
+    "half_life_hours": 6.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "AMPK activator",
+      "Longevity research",
+      "First-line diabetes",
+      "Stacked with GLP-1s"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 1000,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "MOTS-c",
+    "full_name": "Mitochondrial Open Reading Frame of the Twelve S rRNA Type-c",
+    "abbreviations": [
+      "MOTS-c",
+      "motsc",
+      "mots c"
+    ],
+    "brand_names": [],
+    "category": "Metabolism & Fat Loss",
+    "half_life": "~20-30 minutes",
+    "half_life_hours": 0.42,
+    "storage": "Lyophilized: refrigerate, 1-2 years. Reconstituted: refrigerate, 30 days.",
+    "reconstitution": "10 mg vial + 2 mL BAC water = 5 mg/mL. 1 mL = 5 mg.",
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Glutes"
+    ],
+    "benefits": [
+      "Enhances mitochondrial function and increases energy production",
+      "Improves insulin sensitivity",
+      "Promotes fat oxidation",
+      "Increases endurance and exercise capacity",
+      "May have longevity benefits (mimics caloric restriction)"
+    ],
+    "stacking_info": "Pairs with NAD+ for mitochondrial health. Can stack with GLP-1s for metabolic synergy. Often used with CJC-1295/Ipamorelin for body recomposition.",
+    "contraindications": [
+      "Limited human safety data",
+      "Pregnancy/breastfeeding"
+    ],
+    "tags": [
+      "advanced",
+      "research_stage",
+      "metabolism",
+      "longevity"
+    ],
+    "default_dose": 5,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Phosphatidylcholine",
+    "full_name": "Phosphatidylcholine",
+    "abbreviations": [
+      "PC"
+    ],
+    "brand_names": [],
+    "category": "Metabolism & Fat Loss",
+    "half_life": "~Unknown",
+    "half_life_hours": 4.0,
+    "storage": "Refrigerate. IV or injection.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Cell membrane support",
+      "Fat emulsification injection",
+      "Liver health",
+      "IV or SubQ injection for lipodissolve"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 500,
+    "default_dose_unit": "mg",
+    "default_route": "intravenous",
+    "default_frequency": "biweekly"
+  },
+  {
+    "name": "SLU-PP-332",
+    "full_name": "SLU-PP-332",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Metabolism & Fat Loss",
+    "half_life": "~Unknown",
+    "half_life_hours": 4.0,
+    "storage": "Room temperature. Research compound.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Exercise mimetic",
+      "Activates ERR pathways",
+      "Metabolic benefits without exercise",
+      "Research compound"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 50,
+    "default_dose_unit": "mg/kg",
+    "default_route": "intraperitoneal",
+    "default_frequency": "biweekly"
+  },
+  {
+    "name": "Tesofensine",
+    "full_name": "Tesofensine (Serotonin-Norepinephrine-Dopamine Reuptake Inhibitor)",
+    "abbreviations": [
+      "Teso"
+    ],
+    "brand_names": [],
+    "category": "Metabolism & Fat Loss",
+    "half_life": "~220 hours",
+    "half_life_hours": 220.0,
+    "storage": "Room temperature, dry place. Protect from moisture.",
+    "reconstitution": null,
+    "injection_sites": [],
+    "benefits": [
+      "Appetite suppression via triple monoamine reuptake inhibition",
+      "Increases energy expenditure",
+      "Research-stage (Phase 3 trials)",
+      "Not technically a peptide (small molecule)"
+    ],
+    "stacking_info": "Generally used standalone. Do NOT combine with MAO inhibitors or SSRIs/SNRIs due to serotonin syndrome risk. Use caution with GLP-1 agonists.",
+    "contraindications": [
+      "Uncontrolled hypertension",
+      "Cardiovascular disease",
+      "Use of MAO inhibitors",
+      "History of substance abuse",
+      "Pregnancy/breastfeeding",
+      "Not FDA-approved"
+    ],
+    "tags": [
+      "advanced",
+      "research_stage",
+      "oral_administration",
+      "small_molecule"
+    ],
+    "default_dose": 0.5,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  }
+]

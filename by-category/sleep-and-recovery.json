@@ -1,0 +1,33 @@
+[
+  {
+    "name": "DSIP",
+    "full_name": "DSIP",
+    "abbreviations": [
+      "DSIP"
+    ],
+    "brand_names": [],
+    "category": "Sleep & Recovery",
+    "half_life": "~15 min",
+    "half_life_hours": 0.3,
+    "storage": "Lyophilized: refrigerate. Reconstituted: refrigerate 28 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Promotes delta-wave sleep",
+      "Reduces cortisol",
+      "Pain modulation",
+      "Normalizes sleep patterns"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 250,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  }
+]

@@ -1,0 +1,360 @@
+[
+  {
+    "name": "Clomiphene",
+    "full_name": "Clomiphene",
+    "abbreviations": [
+      "Clomid",
+      "clom"
+    ],
+    "brand_names": [
+      "Clomid"
+    ],
+    "category": "Sexual Health",
+    "half_life": "~5-7 days",
+    "half_life_hours": 144.0,
+    "storage": "Room temperature. Oral tablet.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "SERM for fertility",
+      "Stimulates LH/FSH",
+      "Male and female infertility",
+      "Oral tablet"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 50,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Enclomiphene",
+    "full_name": "Enclomiphene",
+    "abbreviations": [
+      "Enclo"
+    ],
+    "brand_names": [],
+    "category": "Sexual Health",
+    "half_life": "~10 hrs",
+    "half_life_hours": 10.0,
+    "storage": "Room temperature. Oral capsule.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "SERM boosts testosterone",
+      "No injections needed",
+      "Maintains fertility",
+      "Fewer sides than clomid"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 12.5,
+    "default_dose_unit": "mg",
+    "default_route": "oral",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Gonadorelin",
+    "full_name": "Gonadorelin",
+    "abbreviations": [
+      "GnRH",
+      "gonado"
+    ],
+    "brand_names": [
+      "Factrel"
+    ],
+    "category": "Sexual Health",
+    "half_life": "~2-4 min",
+    "half_life_hours": 0.05,
+    "storage": "Lyophilized: refrigerate. Reconstituted: use within 24 hrs.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Stimulates LH and FSH",
+      "Maintains fertility during TRT",
+      "Prevents testicular atrophy",
+      "Diagnostic tool"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 100,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "biweekly"
+  },
+  {
+    "name": "HCG",
+    "full_name": "HCG",
+    "abbreviations": [
+      "hcg"
+    ],
+    "brand_names": [
+      "Pregnyl",
+      "Novarel"
+    ],
+    "category": "Sexual Health",
+    "half_life": "~24-36 hrs",
+    "half_life_hours": 30.0,
+    "storage": "Lyophilized: refrigerate. Reconstituted: refrigerate 30 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Mimics LH",
+      "Prevents testicular atrophy on TRT",
+      "Fertility support",
+      "Intratesticular testosterone"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 500,
+    "default_dose_unit": "iu",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Kisspeptin",
+    "full_name": "Kisspeptin-10 (Metastin Fragment) - Reproductive Hormone Modulator",
+    "abbreviations": [
+      "KP-10",
+      "Kisspeptin"
+    ],
+    "brand_names": [],
+    "category": "Sexual Health",
+    "half_life": "~30 minutes",
+    "half_life_hours": 0.5,
+    "storage": "Lyophilized: refrigerate, 1-2 years. Reconstituted: refrigerate, use within 30 days.",
+    "reconstitution": "Reconstitute per vial instructions with BAC water.",
+    "injection_sites": [
+      "Abdomen",
+      "Thigh"
+    ],
+    "benefits": [
+      "Stimulates GnRH release, increases LH and FSH, boosts testosterone/estrogen",
+      "Enhances libido via hormonal pathways",
+      "May improve fertility",
+      "Research-stage (limited human trials)"
+    ],
+    "stacking_info": "Can pair with PT-141 for combined hormonal + neural libido boost. Sometimes used with HCG in fertility protocols.",
+    "contraindications": [
+      "Hormone-sensitive cancers",
+      "Pregnancy/breastfeeding",
+      "Limited human safety data"
+    ],
+    "tags": [
+      "research_stage",
+      "sexual_health",
+      "fertility"
+    ],
+    "default_dose": 100,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Melanotan II",
+    "full_name": "Melanotan II (Melanocortin Receptor Agonist)",
+    "abbreviations": [
+      "MT-II",
+      "MT2",
+      "melanotan",
+      "barbie drug",
+      "tanning peptide"
+    ],
+    "brand_names": [],
+    "category": "Sexual Health",
+    "half_life": "~1 hour",
+    "half_life_hours": 1.0,
+    "storage": "Lyophilized: refrigerate, 1-2 years. Reconstituted: refrigerate, 30 days.",
+    "reconstitution": "10 mg vial + 2 mL BAC water = 5 mg/mL.",
+    "injection_sites": [
+      "Abdomen",
+      "Thigh"
+    ],
+    "benefits": [
+      "Induces skin tanning (melanogenesis)",
+      "Increases libido (similar to PT-141)",
+      "Appetite suppression"
+    ],
+    "stacking_info": "Generally used standalone. PT-141 is the cleaner alternative for libido without the tanning and more significant side effects. Do not combine with PT-141.",
+    "contraindications": [
+      "History of melanoma or skin cancer",
+      "Numerous atypical moles",
+      "Cardiovascular disease",
+      "Pregnancy/breastfeeding"
+    ],
+    "tags": [
+      "advanced",
+      "tanning",
+      "sexual_health"
+    ],
+    "default_dose": 1.0,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Oxytocin",
+    "full_name": "Oxytocin",
+    "abbreviations": [
+      "OT",
+      "oxy",
+      "love peptide"
+    ],
+    "brand_names": [
+      "Pitocin"
+    ],
+    "category": "Sexual Health",
+    "half_life": "~3-5 min",
+    "half_life_hours": 0.07,
+    "storage": "Refrigerate. Nasal: room temp 28 days.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Bonding hormone",
+      "Reduces social anxiety",
+      "Enhances libido",
+      "Compounded nasal spray"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 24,
+    "default_dose_unit": "iu",
+    "default_route": "nasal",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "PT-141",
+    "full_name": "Bremelanotide (Melanocortin Receptor Agonist)",
+    "abbreviations": [
+      "PT-141",
+      "Bremelanotide",
+      "pt141",
+      "pt 141",
+      "bremer",
+      "breme"
+    ],
+    "brand_names": [
+      "Vyleesi"
+    ],
+    "category": "Sexual Health",
+    "half_life": "~2-3 hours",
+    "half_life_hours": 2.5,
+    "storage": "Refrigerate (pre-filled auto-injector).",
+    "reconstitution": "FDA version: N/A (pre-mixed). Compounded: 10 mg vial + 2 mL BAC water = 5 mg/mL. 0.35 mL = 1.75 mg.",
+    "injection_sites": [
+      "Abdomen",
+      "Thigh"
+    ],
+    "benefits": [
+      "Increases sexual desire in men and women",
+      "Works via central nervous system (not hormonal)",
+      "FDA-approved for hypoactive sexual desire disorder (HSDD) in women",
+      "Effective for both psychological and physiological ED/low libido",
+      "Faster onset than Viagra (45 min)"
+    ],
+    "stacking_info": "Standalone for sexual health. Can pair with Kisspeptin for hormonal libido boost. Some users combine with Cialis/Viagra (not officially recommended).",
+    "contraindications": [
+      "Uncontrolled hypertension",
+      "Cardiovascular disease",
+      "Do not use more than 8 times per month",
+      "Pregnancy/breastfeeding"
+    ],
+    "tags": [
+      "fda_approved",
+      "sexual_health",
+      "as_needed"
+    ],
+    "default_dose": 1.75,
+    "default_dose_unit": "mg",
+    "default_route": "subcutaneous",
+    "default_frequency": "custom"
+  },
+  {
+    "name": "Testagen",
+    "full_name": "Testagen",
+    "abbreviations": [],
+    "brand_names": [],
+    "category": "Sexual Health",
+    "half_life": "~Short",
+    "half_life_hours": 1.0,
+    "storage": "Room temperature. Sublingual.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "Testicular bioregulator",
+      "Supports testosterone production",
+      "Reproductive health",
+      "Anti-aging hormonal"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 200,
+    "default_dose_unit": "mcg",
+    "default_route": "subcutaneous",
+    "default_frequency": "daily"
+  },
+  {
+    "name": "Triptorelin",
+    "full_name": "Triptorelin",
+    "abbreviations": [
+      "Trip"
+    ],
+    "brand_names": [
+      "Trelstar"
+    ],
+    "category": "Sexual Health",
+    "half_life": "~3-5 hrs",
+    "half_life_hours": 4.0,
+    "storage": "Lyophilized: room temp. Reconstituted: use immediately.",
+    "reconstitution": null,
+    "injection_sites": [
+      "Abdomen",
+      "Thigh",
+      "Upper arm"
+    ],
+    "benefits": [
+      "GnRH agonist for PCT",
+      "Restores natural testosterone",
+      "Prostate cancer treatment",
+      "Single injection HPTA restart"
+    ],
+    "stacking_info": "",
+    "contraindications": [],
+    "tags": [],
+    "default_dose": 3.75,
+    "default_dose_unit": "mg",
+    "default_route": "intramuscular",
+    "default_frequency": "biweekly"
+  }
+]
