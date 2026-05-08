@@ -55,6 +55,21 @@ This dataset is exported from the live [Dosi](https://heydosi.com) compound data
 
 If you build something with this data, open a PR and we'll add you to the list.
 
+
+## How to Cite
+
+If you use this dataset in research or a publication, please cite:
+
+> Dosi Health. (2026). Peptide Compound Reference Database (Version 1.0) [Data set]. https://github.com/hdeanwhitebot/peptide-database
+
+For academic citations, a DOI will be added via Zenodo shortly.
+
+## Used by
+
+- [**Dosi**](https://heydosi.com) — peptide / GLP-1 / TRT tracker. iOS, Android, and web. Free tier with 180+ compounds, body-map site rotation, reconstitution math, and AI education. ([App Store](https://apps.apple.com/us/app/id6760570176) · [Google Play](https://play.google.com/store/apps/details?id=com.heydosi.dosi))
+
+If you build something with this data, open a PR and we'll add you to the list.
+
 ## License
 
 CC BY 4.0 — use it, fork it, ship it. Attribution to Dosi (link to https://heydosi.com) appreciated.
